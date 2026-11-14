@@ -1,0 +1,16 @@
+traced 18 | counted 14 (success 2, build-stage failures 12) | excluded 4
+distinct feature vectors among counted: 14/14
+PRIMARY (protocol rule)
+  RF_authors        recall 14/14 = 100.0% (95% CI 78.5%-100.0%)
+  RF_drop_g1g2      recall 13/14 = 92.9% (95% CI 68.5%-98.7%)
+  RF_drop_g1g2g3    recall 13/14 = 92.9% (95% CI 68.5%-98.7%)
+secondary (success only)
+  RF_authors        recall 2/2 = 100.0% (95% CI 34.2%-100.0%)
+  RF_drop_g1g2      recall 1/2 = 50.0% (95% CI 9.5%-90.5%)
+  RF_drop_g1g2g3    recall 1/2 = 50.0% (95% CI 9.5%-90.5%)
+excluded:
+  etheeruim-1.0.0.tar.gz: pip failed: not run (python/version/download)
+  py-cdord-1.0.0.tar.gz: pip failed: not run (python/version/download)
+  beauitfulsoup-0.1.tar.gz: probe died
+  beautifusloup4-0.1.tar.gz: probe died
+[+] per-package scores: F4_mal_scores.csv

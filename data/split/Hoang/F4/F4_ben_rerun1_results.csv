@@ -1,0 +1,11 @@
+Package_Name,Status,Probe_Died,Attach_Delay,Install_Seconds,Extract_Seconds,Predict_Seconds,Trace_Bytes,Random-Forest,Var-drop_g1g2,Var-drop_g1g2g3
+json-merge-patch,Success,strace,,0.41,0.035,0.0909,2836437,0.8527,0.8427,0.7803
+izulu,Success,strace,,0.43,0.033,0.0922,2833581,0.8576,0.8531,0.7893
+events,Success,strace,,0.41,0.036,0.0896,2874369,0.8219,0.8643,0.8283
+types-ipaddress,Success,strace,,0.40,0.033,0.0895,2762367,0.8539,0.8427,0.7637
+selinux,Success,strace,,0.42,0.037,0.0897,3012325,0.575,0.2909,0.82
+pyobjc-framework-vision,Failed,strace,,1.14,0.035,0.0826,3018876,0.9114,0.8584,0.8292
+nvidia-cuda-cccl-cu12,Success,strace,,0.76,0.038,0.1005,3146227,0.9023,0.8492,0.8001
+jsonargparse,Success,strace,,0.57,0.034,0.0901,2904533,0.8616,0.8839,0.8283
+redis-py-cluster,Success,strace,,0.47,0.035,0.0956,2836559,0.8231,0.9033,0.773
+pebble,Success,strace,,0.42,0.035,0.0933,2788179,0.8539,0.8427,0.7729

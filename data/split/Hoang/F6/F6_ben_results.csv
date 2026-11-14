@@ -1,0 +1,16 @@
+Package_Name,Status,Probe_Died,Attach_Delay,Install_Seconds,Extract_Seconds,Predict_Seconds,Trace_Bytes,Random-Forest,Var-drop_g1g2,Var-drop_g1g2g3
+apache-airflow-providers-common-sql,Success,filetop,0.11,79.43,0.762,0.0864,196936743,0.367,0.3907,0.3468
+prime-tunnel,Success,none,1.19,1.25,0.013,0.0968,1477627,0.791,0.6407,0.5908
+alibabacloud-openapi-util,Success,none,1.16,5.10,0.052,0.0862,10439910,0.6962,0.547,0.4526
+json-merge-patch,Success,strace,,0.44,0.014,0.0996,1313852,0.7835,0.7656,0.7279
+izulu,Success,strace,,0.41,0.016,0.1,1294549,0.7808,0.7574,0.6908
+events,Success,strace,,0.40,0.014,0.0932,1305299,0.7786,0.7574,0.6908
+types-ipaddress,Success,none,0.08,3.00,0.039,0.0983,6713181,0.6994,0.6389,0.5621
+selinux,Success,none,0.07,3.05,0.046,0.0985,7028108,0.3005,0.2018,0.5786
+pyobjc-framework-vision,Failed,strace,,1.20,0.016,0.0953,1559056,0.8567,0.8082,0.7616
+nvidia-cuda-cccl-cu12,Success,strace,,0.84,0.016,0.1024,1583869,0.844,0.6962,0.6239
+torch-complex,Success,none,1.28,5.80,0.036,0.0833,7457147,0.8288,0.6115,0.5721
+jsonargparse,Success,strace,,0.53,0.015,0.0895,1359266,0.785,0.787,0.6908
+redis-py-cluster,Success,strace,,0.54,0.012,0.1001,1278690,0.8308,0.8416,0.6813
+pebble,Success,strace,,0.52,0.013,0.0971,1291392,0.7786,0.7574,0.6908
+deap,Success,none,1.25,6.02,0.056,0.0899,11704780,0.8585,0.717,0.7044

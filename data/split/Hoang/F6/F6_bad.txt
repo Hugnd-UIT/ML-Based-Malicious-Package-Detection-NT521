@@ -1,0 +1,11 @@
+M parseweb-2
+M beauitfulsoup-0.1
+B json-merge-patch
+B izulu
+B events
+B pyobjc-framework-vision
+B nvidia-cuda-cccl-cu12
+B jsonargparse
+M beautifusloup4-0.1
+B redis-py-cluster
+B pebble

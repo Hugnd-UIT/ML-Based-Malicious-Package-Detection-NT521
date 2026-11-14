@@ -1,0 +1,155 @@
+=== START Sat Nov 14 16:24:07 +07 2026 | F6 | NETMODE=mirror DURATION=120 PIPARGS='' LIST=data/split/Hoang/mix-sens.txt | 4 CPU | 5.15.0-203-generic | Ubuntu 22.04.5 LTS | commit 1f84f7c Merge pull request #1 from hoangnxm/DemoPlan
+f0589da8b2e02410284ec531754952f93b749ba429ca430be75faffafe9d6ee0  models/variant/rf_drop_g1g2.pkl
+0f2fd3e0a17a6830b42c7102e79f90f98b19f7204186a23e03dd7f39186d62da  models/variant/rf_drop_g1g2g3.pkl
+02eaa61f3847f4df5909d836e6d43e5df6ae476f18d68b2d1f03d77e974df993  models/Random-Forest.pkl
+=== malicious archives present: 18/18
+--- [1/33] M libmasksplittool-8.81.tar.gz (16:24:08)
+    Failed probe_died=none delay=0.37s install=14.61s RF=0.8663 drop_g1g2=0.6019 drop_g1g2g3=0.5833
+--- [2/33] B apache-airflow-providers-common-sql (16:26:26)
+    Success probe_died=filetop delay=0.11s install=79.43s RF=0.367 drop_g1g2=0.3907 drop_g1g2g3=0.3468
+--- [3/33] B prime-tunnel (16:28:40)
+    Success probe_died=none delay=1.19s install=1.25s RF=0.791 drop_g1g2=0.6407 drop_g1g2g3=0.5908
+--- [4/33] M parseweb-2.tar.gz (16:30:53)
+    Success probe_died=strace delay=-s install=1.02s RF=0.5576 drop_g1g2=0.274 drop_g1g2g3=0.7423
+--- [5/33] M visamc-10.47.tar.gz (16:33:06)
+    Failed probe_died=none delay=0.62s install=9.63s RF=0.8663 drop_g1g2=0.6019 drop_g1g2g3=0.5833
+--- [6/33] M hydrainfo-1.96.tar.gz (16:35:18)
+    Failed probe_died=none delay=0.68s install=12.09s RF=0.8764 drop_g1g2=0.6019 drop_g1g2g3=0.5836
+--- [7/33] M selfcvmc-8.92.tar.gz (16:37:30)
+    Failed probe_died=none delay=0.67s install=11.88s RF=0.8691 drop_g1g2=0.6019 drop_g1g2g3=0.5833
+--- [8/33] M esqreplacegrandpyw-4.67.tar.gz (16:39:43)
+    Failed probe_died=none delay=0.63s install=11.96s RF=0.8663 drop_g1g2=0.6019 drop_g1g2g3=0.5836
+--- [9/33] B alibabacloud-openapi-util (16:41:56)
+    Success probe_died=none delay=1.16s install=5.10s RF=0.6962 drop_g1g2=0.547 drop_g1g2g3=0.4526
+--- [10/33] M tplibhydrahacked-5.93.tar.gz (16:44:09)
+    Failed probe_died=none delay=0.66s install=11.80s RF=0.8663 drop_g1g2=0.6019 drop_g1g2g3=0.5836
+--- [11/33] M sherms-1.0.tar.gz (16:46:21)
+    Failed probe_died=none delay=0.22s install=2.80s RF=0.876 drop_g1g2=0.6864 drop_g1g2g3=0.5374
+--- [12/33] M beauitfulsoup-0.1.tar.gz (16:48:35)
+    Success probe_died=strace delay=-s install=0.76s RF=0.8459 drop_g1g2=0.8238 drop_g1g2g3=0.6845
+--- [13/33] B json-merge-patch (16:50:48)
+    Success probe_died=strace delay=-s install=0.44s RF=0.7835 drop_g1g2=0.7656 drop_g1g2g3=0.7279
+--- [14/33] B izulu (16:53:01)
+    Success probe_died=strace delay=-s install=0.41s RF=0.7808 drop_g1g2=0.7574 drop_g1g2g3=0.6908
+--- [15/33] M pywstudy-8.98.tar.gz (16:55:13)
+    Failed probe_died=none delay=0.66s install=11.05s RF=0.8663 drop_g1g2=0.6019 drop_g1g2g3=0.5836
+--- [16/33] B events (16:57:27)
+    Success probe_died=strace delay=-s install=0.40s RF=0.7786 drop_g1g2=0.7574 drop_g1g2g3=0.6908
+--- [17/33] M esqcpustudyhydra-1.64.tar.gz (16:59:39)
+    Failed probe_died=none delay=0.62s install=12.12s RF=0.8663 drop_g1g2=0.6019 drop_g1g2g3=0.5833
+--- [18/33] B types-ipaddress (17:01:52)
+    Success probe_died=none delay=0.08s install=3.00s RF=0.6994 drop_g1g2=0.6389 drop_g1g2g3=0.5621
+--- [19/33] M tpmaskstudy-7.68.tar.gz (17:04:05)
+    Failed probe_died=filetop delay=0.07s install=26.21s RF=0.7749 drop_g1g2=0.6668 drop_g1g2g3=0.5841
+--- [20/33] B selinux (17:06:19)
+    Success probe_died=none delay=0.07s install=3.05s RF=0.3005 drop_g1g2=0.2018 drop_g1g2g3=0.5786
+--- [21/33] M private-library-dont-install-3.3.1.tar.gz (17:08:33)
+    Success probe_died=none delay=1.21s install=1.27s RF=0.8651 drop_g1g2=0.7203 drop_g1g2g3=0.7135
+--- [22/33] M etheeruim-1.0.0.tar.gz (17:10:47)
+    Failed probe_died=none delay=1.26s install=385.36s RF=0.7979 drop_g1g2=0.4192 drop_g1g2g3=0.5041
+--- [23/33] B pyobjc-framework-vision (17:17:26)
+    Failed probe_died=strace delay=-s install=1.20s RF=0.8567 drop_g1g2=0.8082 drop_g1g2g3=0.7616
+--- [24/33] M randomhttp-8.20.tar.gz (17:19:38)
+    Failed probe_died=none delay=0.64s install=11.01s RF=0.8663 drop_g1g2=0.6019 drop_g1g2g3=0.5833
+--- [25/33] M esqcraftvisaproof-4.97.tar.gz (17:21:52)
+    Failed probe_died=none delay=0.69s install=21.82s RF=0.7225 drop_g1g2=0.4353 drop_g1g2g3=0.3782
+--- [26/33] B nvidia-cuda-cccl-cu12 (17:24:05)
+    Success probe_died=strace delay=-s install=0.84s RF=0.844 drop_g1g2=0.6962 drop_g1g2g3=0.6239
+--- [27/33] M py-cdord-1.0.0.tar.gz (17:26:17)
+    Failed probe_died=none delay=1.25s install=385.28s RF=0.8002 drop_g1g2=0.4192 drop_g1g2g3=0.5041
+--- [28/33] B torch-complex (17:32:56)
+    Success probe_died=none delay=1.28s install=5.80s RF=0.8288 drop_g1g2=0.6115 drop_g1g2g3=0.5721
+--- [29/33] B jsonargparse (17:35:09)
+    Success probe_died=strace delay=-s install=0.53s RF=0.785 drop_g1g2=0.787 drop_g1g2g3=0.6908
+--- [30/33] M beautifusloup4-0.1.tar.gz (17:37:22)
+    Success probe_died=strace delay=-s install=0.79s RF=0.8459 drop_g1g2=0.8238 drop_g1g2g3=0.6926
+--- [31/33] B redis-py-cluster (17:39:35)
+    Success probe_died=strace delay=-s install=0.54s RF=0.8308 drop_g1g2=0.8416 drop_g1g2g3=0.6813
+--- [32/33] B pebble (17:41:48)
+    Success probe_died=strace delay=-s install=0.52s RF=0.7786 drop_g1g2=0.7574 drop_g1g2g3=0.6908
+--- [33/33] B deap (17:44:01)
+    Success probe_died=none delay=1.25s install=6.02s RF=0.8585 drop_g1g2=0.717 drop_g1g2g3=0.7044
+=== rerun 1: 13 packages (17:46:15)
+--- [1/13] B apache-airflow-providers-common-sql (17:46:15)
+    Success probe_died=none delay=0.06s install=79.78s RF=0.367 drop_g1g2=0.4039 drop_g1g2g3=0.3624
+--- [2/13] M parseweb-2.tar.gz (17:48:28)
+    Success probe_died=strace delay=-s install=0.98s RF=0.5576 drop_g1g2=0.2892 drop_g1g2g3=0.7166
+--- [3/13] M beauitfulsoup-0.1.tar.gz (17:50:41)
+    Success probe_died=strace delay=-s install=0.83s RF=0.8459 drop_g1g2=0.8238 drop_g1g2g3=0.6818
+--- [4/13] B json-merge-patch (17:52:55)
+    Success probe_died=strace delay=-s install=0.38s RF=0.7786 drop_g1g2=0.7574 drop_g1g2g3=0.6908
+--- [5/13] B izulu (17:55:06)
+    Success probe_died=strace delay=-s install=0.39s RF=0.7808 drop_g1g2=0.7574 drop_g1g2g3=0.6925
+--- [6/13] B events (17:57:19)
+    Success probe_died=strace delay=-s install=0.40s RF=0.7786 drop_g1g2=0.7574 drop_g1g2g3=0.6908
+--- [7/13] M tpmaskstudy-7.68.tar.gz (17:59:32)
+    Failed probe_died=none delay=0.67s install=12.00s RF=0.8663 drop_g1g2=0.6019 drop_g1g2g3=0.5833
+--- [8/13] B pyobjc-framework-vision (18:01:45)
+    Failed probe_died=strace delay=-s install=1.10s RF=0.8567 drop_g1g2=0.8082 drop_g1g2g3=0.7616
+--- [9/13] B nvidia-cuda-cccl-cu12 (18:03:58)
+    Success probe_died=strace delay=-s install=0.84s RF=0.844 drop_g1g2=0.6962 drop_g1g2g3=0.6239
+--- [10/13] B jsonargparse (18:06:10)
+    Success probe_died=strace delay=-s install=0.56s RF=0.785 drop_g1g2=0.787 drop_g1g2g3=0.6908
+--- [11/13] M beautifusloup4-0.1.tar.gz (18:08:23)
+    Success probe_died=strace delay=-s install=0.84s RF=0.8436 drop_g1g2=0.8238 drop_g1g2g3=0.6926
+--- [12/13] B redis-py-cluster (18:10:37)
+    Success probe_died=strace delay=-s install=0.56s RF=0.8308 drop_g1g2=0.8416 drop_g1g2g3=0.6813
+--- [13/13] B pebble (18:12:50)
+    Success probe_died=strace delay=-s install=0.49s RF=0.7786 drop_g1g2=0.7574 drop_g1g2g3=0.6908
+=== rerun 2: 11 packages (18:15:03)
+--- [1/11] M parseweb-2.tar.gz (18:15:03)
+    Success probe_died=strace delay=-s install=1.16s RF=0.5576 drop_g1g2=0.2892 drop_g1g2g3=0.7085
+--- [2/11] M beauitfulsoup-0.1.tar.gz (18:17:17)
+    Success probe_died=strace delay=-s install=0.85s RF=0.8459 drop_g1g2=0.8238 drop_g1g2g3=0.6926
+--- [3/11] B json-merge-patch (18:19:31)
+    Success probe_died=none delay=0.09s install=2.99s RF=0.6994 drop_g1g2=0.6389 drop_g1g2g3=0.579
+--- [4/11] B izulu (18:21:44)
+    Success probe_died=strace delay=-s install=0.52s RF=0.7808 drop_g1g2=0.7574 drop_g1g2g3=0.6908
+--- [5/11] B events (18:23:58)
+    Success probe_died=none delay=0.08s install=2.96s RF=0.6994 drop_g1g2=0.6389 drop_g1g2g3=0.579
+--- [6/11] B pyobjc-framework-vision (18:26:12)
+    Failed probe_died=none delay=0.10s install=3.64s RF=0.745 drop_g1g2=0.5468 drop_g1g2g3=0.5203
+--- [7/11] B nvidia-cuda-cccl-cu12 (18:28:25)
+    Success probe_died=none delay=0.09s install=8.92s RF=0.715 drop_g1g2=0.643 drop_g1g2g3=0.5614
+--- [8/11] B jsonargparse (18:30:38)
+    Success probe_died=strace delay=-s install=0.66s RF=0.785 drop_g1g2=0.787 drop_g1g2g3=0.6721
+--- [9/11] M beautifusloup4-0.1.tar.gz (18:32:52)
+    Success probe_died=strace delay=-s install=0.87s RF=0.8459 drop_g1g2=0.8238 drop_g1g2g3=0.6899
+--- [10/11] B redis-py-cluster (18:35:06)
+    Success probe_died=strace delay=-s install=0.63s RF=0.8308 drop_g1g2=0.8416 drop_g1g2g3=0.6813
+--- [11/11] B pebble (18:37:20)
+    Success probe_died=strace delay=-s install=0.61s RF=0.7808 drop_g1g2=0.7574 drop_g1g2g3=0.6813
+=================== BENIGN
+valid benign runs: 10 (excluded 5 of 15)
+RF_authors        FPR 8/10 = 80.0% (95% CI 49.0%-94.3%)
+RF_drop_g1g2      FPR 8/10 = 80.0% (95% CI 49.0%-94.3%)
+RF_drop_g1g2g3    FPR 8/10 = 80.0% (95% CI 49.0%-94.3%)
+paired (same runs): FP only by RF_authors 0 | only by RF_drop_g1g2 0 | exact McNemar p = 1.0000
+  install < 5 s: n=5 | FP RF_authors 4 | RF_drop_g1g2 4 | RF_drop_g1g2g3 5
+  install >= 5 s: n=5 | FP RF_authors 4 | RF_drop_g1g2 4 | RF_drop_g1g2g3 3
+excluded:
+  izulu: probe died
+  pyobjc-framework-vision: pip failed
+  jsonargparse: probe died
+  redis-py-cluster: probe died
+  pebble: probe died
+[+] per-package scores: F6_ben_scores.csv
+=================== MALICIOUS
+traced 18 | counted 13 (success 1, build-stage failures 12) | excluded 5
+distinct feature vectors among counted: 13/13
+PRIMARY (protocol rule)
+  RF_authors        recall 13/13 = 100.0% (95% CI 77.2%-100.0%)
+  RF_drop_g1g2      recall 12/13 = 92.3% (95% CI 66.7%-98.6%)
+  RF_drop_g1g2g3    recall 12/13 = 92.3% (95% CI 66.7%-98.6%)
+secondary (success only)
+  RF_authors        recall 1/1 = 100.0% (95% CI 20.7%-100.0%)
+  RF_drop_g1g2      recall 1/1 = 100.0% (95% CI 20.7%-100.0%)
+  RF_drop_g1g2g3    recall 1/1 = 100.0% (95% CI 20.7%-100.0%)
+excluded:
+  etheeruim-1.0.0.tar.gz: pip failed: not run (python/version/download)
+  py-cdord-1.0.0.tar.gz: pip failed: not run (python/version/download)
+  parseweb-2.tar.gz: probe died
+  beauitfulsoup-0.1.tar.gz: probe died
+  beautifusloup4-0.1.tar.gz: probe died
+[+] per-package scores: F6_mal_scores.csv
+=== ALL DONE Sat Nov 14 18:39:37 +07 2026 | F6_out.tar.gz sha256 81571e5dd61648583a3c6e2c3480e6eb3e8477b57caa1a180f9366519f8dd96f

@@ -1,0 +1,55 @@
+Package_Name,Status,Probe_Died,Attach_Delay,Install_Seconds,Excluded,RF_authors,RF_drop_g1g2,RF_drop_g1g2g3
+libmasksplittool-8.81.tar.gz,Failed,none,0.3,11.17,,0.9669,0.8461,0.7403
+beautifulsoup-3.2.1.tar.gz,Failed,none,0.47,1.45,,0.8939,0.8796,0.7808
+parseweb-2.tar.gz,Success,none,0.92,1.2,,0.496,0.1313,0.7058
+Ailyboostbot-1.0.tar.gz,Failed,none,0.21,3.15,,0.8066,0.6736,0.6225
+visamc-10.47.tar.gz,Failed,none,0.55,11.66,,0.9569,0.8323,0.7287
+hydrainfo-1.96.tar.gz,Failed,none,0.66,9.94,,0.9474,0.8341,0.7129
+colorayma-1.0.0.tar.gz,Failed,none,1.03,389.45,pip failed: not run (python/version/download),0.7335,0.4804,0.3189
+selfcvmc-8.92.tar.gz,Failed,none,0.58,12.02,,0.9508,0.8132,0.6777
+py-supervisa-3.48.tar.gz,Failed,none,0.95,7.31,,0.9597,0.8588,0.763
+esqreplacegrandpyw-4.67.tar.gz,Failed,none,0.68,11.99,,0.9569,0.8303,0.7261
+tplibhydrahacked-5.93.tar.gz,Failed,none,0.6,9.32,,0.9594,0.849,0.773
+sherms-1.0.tar.gz,Failed,none,0.18,3.11,,0.6135,0.6583,0.5998
+guipep-8.85.tar.gz,Failed,none,0.59,12.46,,0.9401,0.8341,0.7035
+coloramae-1.0.0.tar.gz,Failed,none,1.15,388.89,pip failed: not run (python/version/download),0.7584,0.4804,0.3189
+pywstudy-8.98.tar.gz,Failed,none,0.96,8.62,,0.9594,0.849,0.763
+colorsgradient-15.tar.gz,Success,none,1.0,1.55,,0.522,0.168,0.5494
+n1trobrdr-1.0.tar.gz,Failed,none,0.26,3.97,,0.777,0.6583,0.5998
+pythoncaptchasolver-2.0.tar.gz,Success,none,0.82,1.16,,0.9163,0.6012,0.4674
+cryptocomare-0.1.tar.gz,Success,none,0.82,1.33,,0.9044,0.5935,0.473
+webbsocket-client-0.1.tar.gz,Success,none,0.91,1.43,,0.9044,0.6002,0.4731
+esqcpustudyhydra-1.64.tar.gz,Failed,none,0.34,15.91,,0.8237,0.5985,0.4992
+libintlibmc-5.23.tar.gz,Failed,none,0.19,16.98,,0.7489,0.4922,0.5456
+tpmaskstudy-7.68.tar.gz,Failed,none,0.77,10.22,,0.9594,0.849,0.773
+renvidia-5.73.tar.gz,Failed,none,0.34,25.22,,0.7759,0.5604,0.4189
+neftron-1.0.tar.gz,Failed,none,0.27,2.59,,0.9028,0.7362,0.5837
+esqgrandsuper-9.39.tar.gz,Failed,none,0.54,9.53,,0.9496,0.8323,0.7191
+private-library-dont-install-3.3.1.tar.gz,Success,none,0.56,4.94,,0.6443,0.4462,0.3907
+etheeruim-1.0.0.tar.gz,Failed,none,1.0,385.73,pip failed: not run (python/version/download),0.8626,0.5297,0.4565
+randomhttp-8.20.tar.gz,Failed,none,0.53,7.94,,0.9671,0.8608,0.7447
+esqcraftvisaproof-4.97.tar.gz,Failed,none,0.58,7.25,,0.959,0.9139,0.8247
+codeui-0.0.1.tar.gz,Success,none,0.9,2.21,,0.3616,0.1397,0.4747
+tppaypalpytool-2.78.tar.gz,Failed,none,0.84,10.42,,0.9594,0.8608,0.7598
+py-cdord-1.0.0.tar.gz,Failed,none,1.12,391.88,pip failed: not run (python/version/download),0.704,0.4124,0.431
+visaload-9.62.tar.gz,Failed,none,0.31,25.13,,0.7468,0.5092,0.5297
+ywin32-4.5.2.tar.gz,Failed,none,0.5,1.9,,0.9225,0.6779,0.6026
+pysubprocess-1.0.0.tar.gz,Failed,none,0.56,1.76,,0.8813,0.8813,0.7774
+py-ramedre-10.14.tar.gz,Failed,none,0.61,14.45,,0.8703,0.6061,0.4534
+pip-foo-1.2.3.tar.gz,Success,none,0.27,43.66,,0.5525,0.6294,0.3668
+infosys-0.1.0.tar.gz,Failed,none,0.31,8.53,pip failed: not run (python/version/download),0.784,0.5488,0.4426
+libponggetpaypal-2.51.tar.gz,Failed,none,0.65,13.29,,0.8919,0.6495,0.5696
+esqrenvidiaad-6.12.tar.gz,Failed,none,0.62,14.7,,0.8802,0.6035,0.438
+pythoncoloring-1.2.4.tar.gz,Failed,none,0.65,2.13,pip failed: not run (python/version/download),0.8605,0.8253,0.7965
+pyinnstaller-0.1.tar.gz,Success,none,0.81,0.95,,0.917,0.4726,0.4264
+tpproofpip-8.27.tar.gz,Failed,none,0.5,7.33,,0.9671,0.8508,0.7447
+selfintvisa-5.60.tar.gz,Failed,none,0.53,8.04,,0.9667,0.8469,0.7421
+requests-pandas-3.10.17.tar.gz,Failed,none,0.19,2.7,,0.8775,0.6987,0.661
+pysiyte-1.9.tar.gz,Failed,none,0.29,1.36,,0.9103,0.6872,0.5834
+pyefflorer-1.0.1.tar.gz,Success,strace,,0.73,probe died,0.8984,0.8999,0.7135
+pyintaller-0.1.tar.gz,Success,strace,,0.75,probe died,0.9164,0.8852,0.7283
+beauitfulsoup-0.1.tar.gz,Success,strace,,0.73,probe died,0.9164,0.8675,0.7047
+progressar2-0.1.tar.gz,Success,strace,,0.71,probe died,0.9164,0.8675,0.7047
+eautifulsoup-0.1.tar.gz,Success,strace,,0.72,probe died,0.919,0.8701,0.7126
+packagescraperlib-1.4.0.tar.gz,Failed,strace,,0.96,probe died,0.8994,0.877,0.7557
+beautifusloup4-0.1.tar.gz,Success,strace,,0.75,probe died,0.9164,0.8675,0.7047

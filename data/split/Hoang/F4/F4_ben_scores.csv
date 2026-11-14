@@ -1,0 +1,16 @@
+Package_Name,Status,Probe_Died,Attach_Delay,Install_Seconds,Excluded,RF_authors,RF_drop_g1g2,RF_drop_g1g2g3
+apache-airflow-providers-common-sql,Success,none,0.95,59.43,,0.2509,0.3024,0.2181
+prime-tunnel,Success,none,0.94,1.77,,0.819,0.5647,0.5035
+alibabacloud-openapi-util,Success,none,0.87,5.75,,0.787,0.522,0.402
+torch-complex,Success,none,1.26,3.81,,0.7696,0.6923,0.724
+deap,Success,none,0.95,5.53,,0.791,0.6786,0.6603
+json-merge-patch,Success,strace,,0.43,probe died,0.8578,0.8643,0.8283
+izulu,Success,strace,,0.42,probe died,0.8527,0.8427,0.7729
+events,Success,filetop strace,,0.4,probe died,0.8576,0.8531,0.7893
+types-ipaddress,Success,strace,,0.4,probe died,0.8527,0.8427,0.7637
+selinux,Success,strace,,0.45,probe died,0.5675,0.2888,0.773
+pyobjc-framework-vision,Failed,none,0.2,2.0,pip failed,0.8148,0.5624,0.596
+nvidia-cuda-cccl-cu12,Success,strace,,0.78,probe died,0.9005,0.8275,0.7913
+jsonargparse,Success,filetop strace,,0.6,probe died,0.8616,0.8727,0.7893
+redis-py-cluster,Success,strace,,0.47,probe died,0.8943,0.9033,0.773
+pebble,Success,strace,,0.45,probe died,0.8606,0.8529,0.8339

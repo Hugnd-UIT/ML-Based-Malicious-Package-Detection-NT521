@@ -1,0 +1,25 @@
+traced 54 | counted 41 (success 9, build-stage failures 32) | excluded 13
+distinct feature vectors among counted: 41/41
+PRIMARY (protocol rule)
+  RF_authors        recall 39/41 = 95.1% (95% CI 83.9%-98.7%)
+  RF_drop_g1g2      recall 35/41 = 85.4% (95% CI 71.6%-93.1%)
+  RF_drop_g1g2g3    recall 30/41 = 73.2% (95% CI 58.1%-84.3%)
+secondary (success only)
+  RF_authors        recall 7/9 = 77.8% (95% CI 45.3%-93.7%)
+  RF_drop_g1g2      recall 4/9 = 44.4% (95% CI 18.9%-73.3%)
+  RF_drop_g1g2g3    recall 2/9 = 22.2% (95% CI 6.3%-54.7%)
+excluded:
+  colorayma-1.0.0.tar.gz: pip failed: not run (python/version/download)
+  coloramae-1.0.0.tar.gz: pip failed: not run (python/version/download)
+  etheeruim-1.0.0.tar.gz: pip failed: not run (python/version/download)
+  py-cdord-1.0.0.tar.gz: pip failed: not run (python/version/download)
+  infosys-0.1.0.tar.gz: pip failed: not run (python/version/download)
+  pythoncoloring-1.2.4.tar.gz: pip failed: not run (python/version/download)
+  pyefflorer-1.0.1.tar.gz: probe died
+  pyintaller-0.1.tar.gz: probe died
+  beauitfulsoup-0.1.tar.gz: probe died
+  progressar2-0.1.tar.gz: probe died
+  eautifulsoup-0.1.tar.gz: probe died
+  packagescraperlib-1.4.0.tar.gz: probe died
+  beautifusloup4-0.1.tar.gz: probe died
+[+] per-package scores: F1_mal_scores.csv

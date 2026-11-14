@@ -29,7 +29,7 @@ Thêm một mốc tham khảo cho sandbox: lần C và D (mạng NAT thật, cù
 
 ## 4. Cố định
 
-- **Model:** `models/Random-Forest.pkl` (sha256 `02eaa61f…`). Hai biến thể train lại bằng `src/variant/train_variant.py` lúc bắt đầu mỗi lượt; script in sha256 vào log. Ngưỡng 0,5.
+- **Model:** `models/Random-Forest.pkl` (sha256 `02eaa61f…`). Hai biến thể dùng bản đã commit ở `models/variant/` (sha256 trong `expected_model_sha256.txt`), **không train lại**; `verify_nt230.sh` chỉ train khi thiếu file, và in sha256 vào log. Ngưỡng 0,5.
 - **Lần đo bị loại** (giống lần C/D/E): probe eBPF dừng sớm sau tối đa 2 lần chạy lại; Attach_Delay trên 10 giây; không có thời gian cài; gói độc mà pip lỗi trước bước build (xem `score_mal.py`).
 - **Không chạy lại** để lấy số đẹp hơn. Lượt nào dừng giữa chừng thì chạy tiếp bằng đúng lệnh cũ (script tự bỏ qua gói đã đo xong).
 

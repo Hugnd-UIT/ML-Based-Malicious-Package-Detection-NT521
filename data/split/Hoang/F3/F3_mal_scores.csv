@@ -1,0 +1,19 @@
+Package_Name,Status,Probe_Died,Attach_Delay,Install_Seconds,Excluded,RF_authors,RF_drop_g1g2,RF_drop_g1g2g3
+libmasksplittool-8.81.tar.gz,Failed,none,0.88,7.75,,0.8934,0.8687,0.764
+parseweb-2.tar.gz,Success,none,0.97,1.01,,0.5291,0.2959,0.8123
+visamc-10.47.tar.gz,Failed,none,0.52,7.55,,0.9671,0.8508,0.7447
+hydrainfo-1.96.tar.gz,Failed,none,0.42,10.25,,0.9596,0.858,0.7334
+selfcvmc-8.92.tar.gz,Failed,none,0.77,15.81,,0.9,0.7853,0.6791
+esqreplacegrandpyw-4.67.tar.gz,Failed,none,0.53,8.02,,0.9671,0.8608,0.7447
+tplibhydrahacked-5.93.tar.gz,Failed,none,0.53,7.18,,0.9671,0.8508,0.7447
+pywstudy-8.98.tar.gz,Failed,none,0.54,8.09,,0.9667,0.8496,0.7438
+esqcpustudyhydra-1.64.tar.gz,Failed,none,0.49,9.47,,0.9673,0.84,0.7145
+tpmaskstudy-7.68.tar.gz,Failed,none,0.51,7.97,,0.9667,0.8396,0.7438
+private-library-dont-install-3.3.1.tar.gz,Success,none,0.94,0.99,,0.9193,0.7785,0.7825
+randomhttp-8.20.tar.gz,Failed,none,0.56,7.97,,0.9671,0.8608,0.7447
+esqcraftvisaproof-4.97.tar.gz,Failed,none,0.52,7.53,,0.9671,0.8508,0.7447
+py-cdord-1.0.0.tar.gz,Failed,none,0.94,385.12,pip failed: not run (python/version/download),0.8604,0.5295,0.4799
+sherms-1.0.tar.gz,Failed,none,0.34,1.42,,0.9139,0.704,0.5864
+etheeruim-1.0.0.tar.gz,Failed,none,0.92,385.05,pip failed: not run (python/version/download),0.8932,0.5295,0.4799
+beautifusloup4-0.1.tar.gz,Success,none,0.77,0.81,,0.9563,0.8951,0.8796
+beauitfulsoup-0.1.tar.gz,Success,strace,,0.72,probe died,0.9009,0.8475,0.7486

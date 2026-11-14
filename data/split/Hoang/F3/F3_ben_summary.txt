@@ -1,0 +1,19 @@
+valid benign runs: 5 (excluded 10 of 15)
+RF_authors        FPR 4/5 = 80.0% (95% CI 37.6%-96.4%)
+RF_drop_g1g2      FPR 4/5 = 80.0% (95% CI 37.6%-96.4%)
+RF_drop_g1g2g3    FPR 3/5 = 60.0% (95% CI 23.1%-88.2%)
+paired (same runs): FP only by RF_authors 0 | only by RF_drop_g1g2 0 | exact McNemar p = 1.0000
+  install < 5 s: n=2 | FP RF_authors 2 | RF_drop_g1g2 2 | RF_drop_g1g2g3 2
+  install >= 5 s: n=3 | FP RF_authors 2 | RF_drop_g1g2 2 | RF_drop_g1g2g3 1
+excluded:
+  pyobjc-framework-vision: pip failed
+  json-merge-patch: probe died
+  izulu: probe died
+  events: probe died
+  types-ipaddress: probe died
+  selinux: probe died
+  nvidia-cuda-cccl-cu12: probe died
+  jsonargparse: probe died
+  redis-py-cluster: probe died
+  pebble: probe died
+[+] per-package scores: F3_ben_scores.csv
