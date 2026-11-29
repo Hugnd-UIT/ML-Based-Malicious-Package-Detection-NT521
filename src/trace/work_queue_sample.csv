@@ -1,0 +1,4 @@
+package,archive_path,class,source,sha256
+cowsay,,benign,pypi_index,
+colorama,,benign,pypi_index,
+six,,benign,pypi_index,

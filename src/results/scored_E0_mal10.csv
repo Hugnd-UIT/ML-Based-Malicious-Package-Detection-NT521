@@ -1,0 +1,11 @@
+Package_Name,Level_pred,proba_malicious,partial,install_status
+aaiohttp-0.1.tar.gz,1,0.9844325274451555,False,success
+aihottp-0.1.tar.gz,1,0.9836395326493009,False,success
+aiohhttp-0.1.tar.gz,1,0.9836395326493009,False,success
+aiohtpt-0.1.tar.gz,1,0.9836395326493009,False,success
+aiohtt-0.1.tar.gz,1,0.9836395326493009,False,success
+aiohttpp-0.1.tar.gz,1,0.9844325274451555,False,success
+aioohttp-0.1.tar.gz,1,0.9836395326493009,False,success
+aiothtp-0.1.tar.gz,1,0.9836395326493009,False,success
+aiotoolsbox-1.4.5.tar.gz,0,0.006357677355274517,False,build_failed
+amtplotlib-0.1.tar.gz,1,0.9883893098727926,False,success

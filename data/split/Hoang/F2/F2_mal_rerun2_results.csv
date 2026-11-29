@@ -1,4 +1,0 @@
-Package_Name,Status,Probe_Died,Attach_Delay,Install_Seconds,Extract_Seconds,Predict_Seconds,Trace_Bytes,Random-Forest,Var-drop_g1g2,Var-drop_g1g2g3
-sherms-1.0.tar.gz,Failed,none,0.27,1.39,0.04,0.0932,3231451,0.8946,0.7039,0.5836
-beauitfulsoup-0.1.tar.gz,Success,none,0.53,0.92,0.031,0.0898,2865681,0.9044,0.5935,0.467
-beautifusloup4-0.1.tar.gz,Success,strace,,0.71,0.034,0.0876,2936833,0.8983,0.8656,0.7692

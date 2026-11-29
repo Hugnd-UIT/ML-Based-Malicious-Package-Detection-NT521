@@ -1,0 +1,6 @@
+runA_malicious: 0 / 1111 file co execve sudo/iptables
+runB_malicious: 0 / 633 file co execve sudo/iptables
+runB_cf_malicious: 0 / 139 file co execve sudo/iptables
+runA_benign: 0 / 2354 file co execve sudo/iptables
+runB_benign: 0 / 1413 file co execve sudo/iptables
+SCAN_DONE

@@ -1,0 +1,10 @@
+                               feature_set       model   n  seeds  folds  recall_mean  recall_sd  fpr_mean  fpr_sd  f1_mean  f1_sd  accuracy_mean  accuracy_sd
+                                    static          GB 269     10    5.0        0.913      0.010     0.070   0.011    0.921  0.008          0.922        0.008
+                                    static          RF 269     10    5.0        0.914      0.008     0.059   0.011    0.927  0.005          0.928        0.005
+                                   dynamic          GB 269     10    5.0        0.939      0.008     0.028   0.009    0.955  0.007          0.956        0.007
+                                   dynamic          RF 269     10    5.0        0.926      0.010     0.036   0.007    0.944  0.004          0.945        0.004
+                            dynamic+static          GB 269     10    5.0        0.954      0.010     0.028   0.008    0.963  0.006          0.963        0.006
+                            dynamic+static          RF 269     10    5.0        0.925      0.008     0.040   0.007    0.942  0.005          0.943        0.004
+dynamic 36 (train CSV tac gia -> test 270) GB E0-clean 269      1    NaN        0.696        NaN     0.007     NaN    0.817    NaN          0.844          NaN
+
+[1 goi bi loai vi thieu ket qua quet tinh] -> results/baselines_cv_runB.csv

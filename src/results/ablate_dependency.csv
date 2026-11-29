@@ -1,0 +1,13 @@
+variant,dieu_kien,bat_duoc_tren_8,proba_trung_vi
+E0-clean,"1. PRE (goc, 0 dependency)",8,0.9728547184509784
+E0-clean,2. CF (+2 dependency that),0,0.006325301153992104
+E0-clean,3. PRE + chi dependency cua CF,0,0.06560430005147136
+E0-clean,4. CF + dependency tra ve cua PRE,8,0.8826530081339079
+E1,"1. PRE (goc, 0 dependency)",8,0.8191569470203565
+E1,2. CF (+2 dependency that),0,0.10756623985057784
+E1,3. PRE + chi dependency cua CF,8,0.8191569470203565
+E1,4. CF + dependency tra ve cua PRE,0,0.10756623985057784
+E2,"1. PRE (goc, 0 dependency)",8,0.7819010067392722
+E2,2. CF (+2 dependency that),0,0.1475220027293303
+E2,3. PRE + chi dependency cua CF,8,0.7819010067392722
+E2,4. CF + dependency tra ve cua PRE,0,0.1475220027293303

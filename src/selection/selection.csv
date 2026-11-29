@@ -1,0 +1,331 @@
+label,role,name,version,source,registry_path_or_rank,date,note
+malicious,main,randar303,0.1.1,pypi_malregistry,randar303/0.1.1/randar303-0.1.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,get-incorrect-name-bob,0.1.0,pypi_malregistry,get-incorrect-name-bob/0.1.0/get_incorrect_name_bob-0.1.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,atlasctf-21-prod-14,99.99.99.1,pypi_malregistry,atlasctf-21-prod-14/99.99.99.1/atlasctf_21_prod_14-99.99.99.1.tar.gz,2026-03-21,ngay = ngay commit them vao registry
+malicious,main,mcp-runcmd-server,1.0,pypi_malregistry,mcp-runcmd-server/1.0/mcp_runcmd_server-1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,nukecount,0.1.1,pypi_malregistry,nukecount/0.1.1/nukecount-0.1.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,talbat,1.0.0,pypi_malregistry,talbat/1.0.0/talbat-1.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,perfviewer,14.2.5,pypi_malregistry,perfviewer/14.2.5/perfviewer-14.2.5.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,ateslassia,3.0.0,pypi_malregistry,ateslassia/3.0.0/ateslassia-3.0.0.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,main,telethon-pro-safe,3.0.2,pypi_malregistry,telethon-pro-safe/3.0.2/telethon_pro_safe-3.0.2.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,bbranger,999.0.0.dev0,pypi_malregistry,bbranger/999.0.0.dev0/bbranger-999.0.0.dev0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,Pymem-win,1.14.0,pypi_malregistry,Pymem-win/1.14.0/pymem_win-1.14.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,mlflow-ui,2.7.3,pypi_malregistry,mlflow-ui/2.7.3/mlflow_ui-2.7.3.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,fetch-data-api-syncapi,0.1.0,pypi_malregistry,fetch-data-api-syncapi/0.1.0/fetch_data_api_syncapi-0.1.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,catchmeoutsidehawbade,1.0.1,pypi_malregistry,catchmeoutsidehawbade/1.0.1/catchmeoutsidehawbade-1.0.1.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,nofex-hack,0.0.1,pypi_malregistry,nofex-hack/0.0.1/nofex-hack-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,pyfernet,0.0.1,pypi_malregistry,pyfernet/0.0.1/pyfernet-0.0.1.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,main,testcatplzignore,0.0.1,pypi_malregistry,testcatplzignore/0.0.1/testcatplzignore-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,web3-checksums,2.0,pypi_malregistry,web3-checksums/2.0/web3_checksums-2.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,procoder,0.0.2,pypi_malregistry,procoder/0.0.2/procoder-0.0.2.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,fsspecc,1.0.0,pypi_malregistry,fsspecc/1.0.0/fsspecc-1.0.0.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,main,tronpropy,0.1.0,pypi_malregistry,tronpropy/0.1.0/tronpropy-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,ga3farifo,1.0.0,pypi_malregistry,ga3farifo/1.0.0/ga3farifo-1.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,qzc690383,1.0.0,pypi_malregistry,qzc690383/1.0.0/qzc690383-1.0.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,exorigsim,0.1.0,pypi_malregistry,exorigsim/0.1.0/exorigsim-0.1.0.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,ml-core-airflow-auth,0.0.1,pypi_malregistry,ml-core-airflow-auth/0.0.1/ml_core_airflow_auth-0.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,humunaiodio2443,0.3.6,pypi_malregistry,humunaiodio2443/0.3.6/humunaiodio2443-0.3.6.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,spoof-user-agent,5.31.6,pypi_malregistry,spoof-user-agent/5.31.6/spoof-user-agent-5.31.6.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,helu,0.2.0,pypi_malregistry,helu/0.2.0/helu-0.2.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,copytrading,2.33.0,pypi_malregistry,copytrading/2.33.0/copytrading-2.33.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,walletsutils,0.1.0,pypi_malregistry,walletsutils/0.1.0/walletsutils-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,tosa-serialization-lib,0.0.0,pypi_malregistry,tosa-serialization-lib/0.0.0/tosa_serialization_lib-0.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,nukeport,0.1.1,pypi_malregistry,nukeport/0.1.1/nukeport-0.1.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,namedpkg,1.0,pypi_malregistry,namedpkg/1.0/namedpkg-1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,trongridlib,0.0.1,pypi_malregistry,trongridlib/0.0.1/trongridlib-0.0.1.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,main,permsupping,1.0.0,pypi_malregistry,permsupping/1.0.0/permsupping-1.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,yt-api-dlp,0.1.1,pypi_malregistry,yt-api-dlp/0.1.1/yt_api_dlp-0.1.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,LLMGenerator,2.21,pypi_malregistry,LLMGenerator/2.21/llmgenerator-2.21.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,tronlinknet,0.1.0,pypi_malregistry,tronlinknet/0.1.0/tronlinknet-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,veriftest1asdlaaa,1,pypi_malregistry,veriftest1asdlaaa/1/veriftest1asdlaaa-1.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,main,my-pipeline-watcher-poc,99999.99999.1,pypi_malregistry,my-pipeline-watcher-poc/99999.99999.1/my_pipeline_watcher_poc-99999.99999.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,scan-checker,0.1.0,pypi_malregistry,scan-checker/0.1.0/scan_checker-0.1.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,robase-library-quick-install,2.5.0,pypi_malregistry,robase-library-quick-install/2.5.0/robase_library_quick_install-2.5.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,ariadne-federation,1.0.0,pypi_malregistry,ariadne-federation/1.0.0/ariadne_federation-1.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,sisaws,2.1.6,pypi_malregistry,sisaws/2.1.6/sisaws-2.1.6.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,pyximport,0.0.1,pypi_malregistry,pyximport/0.0.1/pyximport-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,thistlerun,0.1.0,pypi_malregistry,thistlerun/0.1.0/thistlerun-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,license-checker,0.1.2,pypi_malregistry,license-checker/0.1.2/license_checker-0.1.2.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,req-ase,0.0.3,pypi_malregistry,req-ase/0.0.3/req_ase-0.0.3.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,icinga,99.1.0,pypi_malregistry,icinga/99.1.0/icinga-99.1.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,thisismytest,2.0.0,pypi_malregistry,thisismytest/2.0.0/thisismytest-2.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,soundsocket,0.1.0,pypi_malregistry,soundsocket/0.1.0/soundsocket-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,sodha,4.0.0,pypi_malregistry,sodha/4.0.0/sodha-4.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,index-forum,2.5.4,pypi_malregistry,index-forum/2.5.4/index_forum-2.5.4.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,websign,0.1.0,pypi_malregistry,websign/0.1.0/websign-0.1.0.tar.gz,2025-05-04,ngay = ngay commit them vao registry
+malicious,main,vfat-ai,0.3.151,pypi_malregistry,vfat-ai/0.3.151/vfat_ai-0.3.151.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,textwrap-formatter,1.2.4,pypi_malregistry,textwrap-formatter/1.2.4/textwrap_formatter-1.2.4.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,polymarkets-sdk,1.0.0,pypi_malregistry,polymarkets-sdk/1.0.0/polymarkets_sdk-1.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,qowa,0.1.0,pypi_malregistry,qowa/0.1.0/qowa-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,crc32fast,1.0.99,pypi_malregistry,crc32fast/1.0.99/crc32fast-1.0.99.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,gt-tester-exp-profiler-exp-00000015,1.0.0,pypi_malregistry,gt-tester-exp-profiler-exp-00000015/1.0.0/gt_tester_exp_profiler_exp_00000015-1.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,shoots-flutter,0.1.1,pypi_malregistry,shoots-flutter/0.1.1/shoots_flutter-0.1.1.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,main,ninja-core-optimizer,1.3.3,pypi_malregistry,ninja-core-optimizer/1.3.3/ninja_core_optimizer-1.3.3.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,moveworks-capi-starter,0.0.0,pypi_malregistry,moveworks-capi-starter/0.0.0/moveworks_capi_starter-0.0.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,prosocks,1.0.0,pypi_malregistry,prosocks/1.0.0/prosocks-1.0.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,mi-test-99-tuapellido,99.9,pypi_malregistry,mi-test-99-tuapellido/99.9/mi_test_99_tuapellido-99.9.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,fire-eye-bcs,2.4,pypi_malregistry,fire-eye-bcs/2.4/fire_eye_bcs-2.4.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,deebug,1.0.0,pypi_malregistry,deebug/1.0.0/deebug-1.0.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,salesforce-sysutils-diagnostics,0.1.0,pypi_malregistry,salesforce-sysutils-diagnostics/0.1.0/salesforce_sysutils_diagnostics-0.1.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,triple-equals,10.0.1,pypi_malregistry,triple-equals/10.0.1/triple_equals-10.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,gemini-ai-api,2.33.0,pypi_malregistry,gemini-ai-api/2.33.0/gemini_ai_api-2.33.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,f5-logger,99.0.0,pypi_malregistry,f5-logger/99.0.0/f5_logger-99.0.0.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,dexscreener-charts,1.0.0,pypi_malregistry,dexscreener-charts/1.0.0/dexscreener_charts-1.0.0.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,main,myproject-bola,1.0.0,pypi_malregistry,myproject-bola/1.0.0/myproject_bola-1.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,graponater,1.0.0,pypi_malregistry,graponater/1.0.0/graponater-1.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,new-sql,0.6,pypi_malregistry,new-sql/0.6/new_sql-0.6.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,medifile,2.1,pypi_malregistry,medifile/2.1/medifile-2.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,thornqueue,0.1.0,pypi_malregistry,thornqueue/0.1.0/thornqueue-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,hironobunigo,1.0,pypi_malregistry,hironobunigo/1.0/hironobunigo-1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,abhamzufu,1.0.0,pypi_malregistry,abhamzufu/1.0.0/abhamzufu-1.0.0.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,nerfstudio-gs,99.0.2,pypi_malregistry,nerfstudio-gs/99.0.2/nerfstudio_gs-99.0.2.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,binproto,1.0.1,pypi_malregistry,binproto/1.0.1/binproto-1.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,test422,1.0.1,pypi_malregistry,test422/1.0.1/test422-1.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,anthropic-sdk,0.1.0,pypi_malregistry,anthropic-sdk/0.1.0/anthropic_sdk-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,rtcpy,1.6.3,pypi_malregistry,rtcpy/1.6.3/rtcpy-1.6.3.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,kdewebhelper,1.0.0,pypi_malregistry,kdewebhelper/1.0.0/kdewebhelper-1.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,dns-lexiconrequests-mock,0.2.64,pypi_malregistry,dns-lexiconrequests-mock/0.2.64/dns_lexiconrequests_mock-0.2.64.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,ln9qw38745g,0.1.0,pypi_malregistry,ln9qw38745g/0.1.0/ln9qw38745g-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,semveer,1.0.0,pypi_malregistry,semveer/1.0.0/semveer-1.0.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,kestreljob,0.1.0,pypi_malregistry,kestreljob/0.1.0/kestreljob-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,aiosendletter,0.2.0,pypi_malregistry,aiosendletter/0.2.0/aiosendletter-0.2.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,vcdiff-py,2.1.0,pypi_malregistry,vcdiff-py/2.1.0/vcdiff-py-2.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,malpkgv2.0,0.1.0,pypi_malregistry,malpkgv2.0/0.1.0/malpkgv2_0-0.1.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,doxer,0.1,pypi_malregistry,doxer/0.1/doxer-0.1.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,websetup,0.1.0,pypi_malregistry,websetup/0.1.0/websetup-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,win32str,0.0.1,pypi_malregistry,win32str/0.0.1/win32str-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,ilovemadpussy9,0.1.0,pypi_malregistry,ilovemadpussy9/0.1.0/ilovemadpussy9-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,ctf-q21-empire-tmp-bw126916,0.0.10,pypi_malregistry,ctf-q21-empire-tmp-bw126916/0.0.10/ctf-q21-empire-tmp-bw126916-0.0.10.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,blobhunter-depconf-poc,999.0.0,pypi_malregistry,blobhunter-depconf-poc/999.0.0/blobhunter_depconf_poc-999.0.0.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,sfnt2woff-zopfli,0.0.0,pypi_malregistry,sfnt2woff-zopfli/0.0.0/sfnt2woff_zopfli-0.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,dwh-kafka-client,0.0.1,pypi_malregistry,dwh-kafka-client/0.0.1/dwh_kafka_client-0.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,tronhexpy,0.0.1,pypi_malregistry,tronhexpy/0.0.1/tronhexpy-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,media-manager5,0.1.0,pypi_malregistry,media-manager5/0.1.0/media_manager5-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,toorc,0.0.1,pypi_malregistry,toorc/0.0.1/toorc-0.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,spyderlib,0.0.1,pypi_malregistry,spyderlib/0.0.1/spyderlib-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,fromwherebitch,0.1.3,pypi_malregistry,fromwherebitch/0.1.3/fromwherebitch-0.1.3.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,dt-validator,0.3.0,pypi_malregistry,dt-validator/0.3.0/dt_validator-0.3.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,treeherder-submitter,0.0.1,pypi_malregistry,treeherder-submitter/0.0.1/treeherder_submitter-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,cobbleload,0.1.0,pypi_malregistry,cobbleload/0.1.0/cobbleload-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,xenlib,0.1.0,pypi_malregistry,xenlib/0.1.0/xenlib-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,kzip,0.1.0,pypi_malregistry,kzip/0.1.0/kzip-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,auclean,0.4.2,pypi_malregistry,auclean/0.4.2/auclean-0.4.2.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,web3-request,1.7.53,pypi_malregistry,web3-request/1.7.53/web3-request-1.7.53.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,anku2-rce,0.0.1,pypi_malregistry,anku2-rce/0.0.1/anku2_rce-0.0.1.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,npp-ml,0.1.10,pypi_malregistry,npp-ml/0.1.10/npp_ml-0.1.10.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,main,cyberday26szymon-logging,0.0.1,pypi_malregistry,cyberday26szymon-logging/0.0.1/cyberday26szymon_logging-0.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,py-requests,0.41.25,pypi_malregistry,py-requests/0.41.25/py_requests-0.41.25.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,dmclc,2.1.2,pypi_malregistry,dmclc/2.1.2/dmclc-2.1.2.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,octopus32,0.1.0,pypi_malregistry,octopus32/0.1.0/octopus32-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,iscc-flag,0.0.1,pypi_malregistry,iscc-flag/0.0.1/iscc_flag-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,ctf-toolkit,0.1.0,pypi_malregistry,ctf-toolkit/0.1.0/ctf_toolkit-0.1.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,kube-health-tools,1.0.0,pypi_malregistry,kube-health-tools/1.0.0/kube_health_tools-1.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,aet-test,1.0.1,pypi_malregistry,aet-test/1.0.1/aet_test-1.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,m5tlprovetomegz,0.1.0,pypi_malregistry,m5tlprovetomegz/0.1.0/m5tlprovetomegz-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,jsonreq-ase,0.0.3,pypi_malregistry,jsonreq-ase/0.0.3/jsonreq_ase-0.0.3.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,my-fun-tools,0.1.1,pypi_malregistry,my-fun-tools/0.1.1/my_fun_tools-0.1.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,telebot-infee,0.3,pypi_malregistry,telebot-infee/0.3/telebot_infee-0.3.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,pckg-sv,0.1.0,pypi_malregistry,pckg-sv/0.1.0/pckg_sv-0.1.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,ora3,0.1.1,pypi_malregistry,ora3/0.1.1/ora3-0.1.1.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,main,cffi-curl,0.13.0,pypi_malregistry,cffi-curl/0.13.0/cffi_curl-0.13.0.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,main,rbx-cookie,0.0.1,pypi_malregistry,rbx-cookie/0.0.1/rbx_cookie-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,weorewfoi2393,1.0.0,pypi_malregistry,weorewfoi2393/1.0.0/weorewfoi2393-1.0.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,baidubsrc,0.0.1,pypi_malregistry,baidubsrc/0.0.1/baidubsrc-0.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,hiveos-sdk,2.33.0,pypi_malregistry,hiveos-sdk/2.33.0/hiveos_sdk-2.33.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,main,pyrogrom,0.3,pypi_malregistry,pyrogrom/0.3/pyrogrom-0.3.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,main,jie-utility-package,1.5.0,pypi_malregistry,jie-utility-package/1.5.0/jie_utility_package-1.5.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,reserve,anistream,0.0.1,pypi_malregistry,anistream/0.0.1/anistream-0.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,reserve,paysafe-api,1.0.0,pypi_malregistry,paysafe-api/1.0.0/paysafe_api-1.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,reserve,fontcase,0.1.0,pypi_malregistry,fontcase/0.1.0/fontcase-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,reserve,phonemeprobe,0.1.0,pypi_malregistry,phonemeprobe/0.1.0/phonemeprobe-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,reserve,lucy-python-script-2030,0.1.1,pypi_malregistry,lucy-python-script-2030/0.1.1/lucy_python_script_2030-0.1.1.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,reserve,blackspammerbd-workout,1.0.0,pypi_malregistry,blackspammerbd-workout/1.0.0/blackspammerbd_workout-1.0.0.tar.gz,2025-08-10,ngay = ngay commit them vao registry
+malicious,reserve,fuckyoubitch,0.1.1,pypi_malregistry,fuckyoubitch/0.1.1/fuckyoubitch-0.1.1.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,reserve,wisecloudcyberark,1.4.0,pypi_malregistry,wisecloudcyberark/1.4.0/wisecloudcyberark-1.4.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,reserve,hex2pcap,99.0.0,pypi_malregistry,hex2pcap/99.0.0/hex2pcap-99.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,reserve,my-private-pkg,0.1.1,pypi_malregistry,my-private-pkg/0.1.1/my_private_pkg-0.1.1.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,reserve,code-transfering-4,0.1,pypi_malregistry,code-transfering-4/0.1/code_transfering_4-0.1.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,reserve,jinja22,1.1.0,pypi_malregistry,jinja22/1.1.0/jinja22-1.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,kraken-trader,1.0.1,pypi_malregistry,kraken-trader/1.0.1/kraken_trader-1.0.1.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,reserve,packed-w3shi,0.0.1,pypi_malregistry,packed-w3shi/0.0.1/packed_w3shi-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,gptall,0.0.1,pypi_malregistry,gptall/0.0.1/gptall-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,duc193,0.1.0,pypi_malregistry,duc193/0.1.0/duc193-0.1.0.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,reserve,nebulallm,1.4.3,pypi_malregistry,nebulallm/1.4.3/nebulallm-1.4.3.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,reserve,k7eeel,0.1.0,pypi_malregistry,k7eeel/0.1.0/k7eeel-0.1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,tronkeyspy,0.0.1,pypi_malregistry,tronkeyspy/0.0.1/tronkeyspy-0.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,sqiul83,1.0,pypi_malregistry,sqiul83/1.0/sqiul83-1.0.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,jsonschemavalidation,4.26.0,pypi_malregistry,jsonschemavalidation/4.26.0/jsonschemavalidation-4.26.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,reserve,lyft-avidl,15.0.1,pypi_malregistry,lyft-avidl/15.0.1/lyft-avidl-15.0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,huzzleuo130,0.1,pypi_malregistry,huzzleuo130/0.1/huzzleuo130-0.1.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,tkinnter,3.22.6,pypi_malregistry,tkinnter/3.22.6/tkinnter-3.22.6.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,mistral-workflows-plugins-mistralai,999.0.0,pypi_malregistry,mistral-workflows-plugins-mistralai/999.0.0/mistral_workflows_plugins_mistralai-999.0.0.tar.gz,2026-07-21,ngay = ngay commit them vao registry
+malicious,reserve,badgertask,0.1.0,pypi_malregistry,badgertask/0.1.0/badgertask-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,reserve,cheezokdi10,0.1,pypi_malregistry,cheezokdi10/0.1/cheezokdi10-0.1.tar.gz,2026-01-24,ngay = ngay commit them vao registry
+malicious,reserve,rehttps,2.32.3,pypi_malregistry,rehttps/2.32.3/rehttps-2.32.3.tar.gz,2026-06-14,ngay = ngay commit them vao registry
+malicious,reserve,filipt,0.1.0,pypi_malregistry,filipt/0.1.0/filipt-0.1.0.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+malicious,reserve,bfox-build-utils,1.0.997,pypi_malregistry,bfox-build-utils/1.0.997/bfox_build_utils-1.0.997.tar.gz,2026-11-11,ngay = ngay commit them vao registry
+benign,main,pex,2.107.1,pypi_top,1847,2026-11-06,"requires_python=!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,!=3.4.*,<3.17,>=2.7;pure_python=True"
+benign,main,aiohttp-fast-zlib,0.3.0,pypi_top,3070,2025-06-07,requires_python=>=3.9;pure_python=True
+benign,main,h5netcdf,1.8.3,pypi_top,2398,2026-11-11,requires_python=>=3.9;pure_python=True
+benign,main,bump-my-version,1.8.1,pypi_top,4021,2026-11-01,requires_python=>=3.10;pure_python=True
+benign,main,dataclasses-json-speakeasy,0.5.11,pypi_top,3453,2024-02-01,"requires_python=>=3.7,<4.0;pure_python=True"
+benign,main,livekit-plugins-silero,1.8.13,pypi_top,2274,2026-11-18,"requires_python=<3.15,>=3.10.0;pure_python=True"
+benign,main,array-api-compat,1.16.0,pypi_top,2754,2026-10-25,requires_python=>=3.10;pure_python=True
+benign,main,pylint-plugin-utils,0.9.0,pypi_top,2208,2025-06-24,"requires_python=<4.0,>=3.9;pure_python=True"
+benign,main,pandas-market-calendars,5.6.1,pypi_top,2843,2026-11-14,requires_python=>=3.10;pure_python=True
+benign,main,backports-strenum,1.3.1,pypi_top,2943,2023-12-09,"requires_python=>=3.8.6,<3.11;pure_python=True"
+benign,main,microsoft-teams-cards,2.2.1,pypi_top,4543,2026-11-10,"requires_python=<4.0,>=3.11;pure_python=True"
+benign,main,pylev,1.4.0,pypi_top,4398,2021-05-30,requires_python=;pure_python=True
+benign,main,pyomo,6.11.0,pypi_top,4064,2026-11-19,requires_python=>=3.10;pure_python=True
+benign,main,opentelemetry-instrumentation-anthropic,0.63.1,pypi_top,2288,2026-11-16,"requires_python=<4,>=3.10;pure_python=True"
+benign,main,flask-migrate,4.1.0,pypi_top,2080,2025-01-10,requires_python=>=3.6;pure_python=True
+benign,main,opencensus-context,0.1.3,pypi_top,1046,2022-08-03,requires_python=;pure_python=True
+benign,main,mypy-boto3-glue,1.44.8,pypi_top,1484,2026-11-20,requires_python=>=3.9;pure_python=True
+benign,main,langchain-litellm,0.11.2,pypi_top,3878,2026-10-25,"requires_python=<4.0,>=3.11;pure_python=True"
+benign,main,construct-typing,0.8.1,pypi_top,3671,2026-07-23,requires_python=>=3.10;pure_python=True
+benign,main,langchain-google-community,5.1.1,pypi_top,1099,2026-10-05,"requires_python=<4.0.0,>=3.10.0;pure_python=True"
+benign,main,exchangelib,5.6.0,pypi_top,3844,2025-10-10,requires_python=>=3.10;pure_python=True
+benign,main,typed-settings,26.1.0,pypi_top,3409,2026-11-05,requires_python=>=3.11;pure_python=True
+benign,main,ghapi,2.1.5,pypi_top,802,2026-10-27,requires_python=>=3.10;pure_python=True
+benign,main,pyod,3.6.8,pypi_top,2483,2026-11-12,requires_python=>=3.9;pure_python=True
+benign,main,python-iso639,2026.11.7,pypi_top,2358,2026-11-07,requires_python=>=3.11;pure_python=True
+benign,main,pyreadline3,3.5.6,pypi_top,3214,2026-05-14,requires_python=>=3.8;pure_python=True
+benign,main,aws-xray-sdk,2.16.0,pypi_top,958,2026-10-30,requires_python=>=3.7;pure_python=True
+benign,main,httpx-sse,0.4.3,pypi_top,168,2025-10-10,requires_python=>=3.9;pure_python=True
+benign,main,clickclick,20.10.2,pypi_top,2610,2020-10-03,requires_python=;pure_python=True
+benign,main,datacontract-specification,1.2.3,pypi_top,4175,2025-09-25,requires_python=>=3.10;pure_python=True
+benign,main,domdf-python-tools,3.11.0,pypi_top,4495,2026-10-22,requires_python=>=3.7;pure_python=True
+benign,main,aws-sam-cli,1.174.0,pypi_top,3854,2026-11-20,requires_python=>=3.10;pure_python=True
+benign,main,sqlmodel,0.0.50,pypi_top,704,2026-11-13,requires_python=>=3.11;pure_python=True
+benign,main,pulumi-azure-native,3.32.0,pypi_top,4580,2026-11-19,requires_python=>=3.9;pure_python=True
+benign,main,mypy-boto3-ses,1.44.0,pypi_top,2844,2026-11-10,requires_python=>=3.9;pure_python=True
+benign,main,svix-ksuid,0.7.0,pypi_top,4311,2026-03-14,requires_python=>=3.10;pure_python=True
+benign,main,cadquery,2.8.0,pypi_top,2867,2026-06-21,requires_python=>=3.11;pure_python=True
+benign,main,requests-pkcs12,1.27,pypi_top,4681,2025-09-07,requires_python=>=3.7;pure_python=True
+benign,main,findpython,0.9.0,pypi_top,589,2026-10-23,requires_python=>=3.10;pure_python=True
+benign,main,itypes,1.2.0,pypi_top,4156,2020-04-19,requires_python=;pure_python=True
+benign,main,graphene-sqlalchemy,2.3.0,pypi_top,4623,2020-06-04,requires_python=;pure_python=True
+benign,main,grpc-interceptor,0.15.4,pypi_top,947,2023-11-16,"requires_python=>=3.7,<4.0;pure_python=True"
+benign,main,tqdm-loggable,0.4.1,pypi_top,3781,2026-03-16,requires_python=>=3.10;pure_python=True
+benign,main,redisvl,0.32.1,pypi_top,3111,2026-11-18,"requires_python=<3.16,>=3.11;pure_python=True"
+benign,main,parsedatetime,2.6,pypi_top,725,2020-05-31,requires_python=;pure_python=True
+benign,main,opencensus-ext-azure,1.1.15,pypi_top,1773,2025-06-03,requires_python=;pure_python=True
+benign,main,datadog-api-client,2.62.0,pypi_top,825,2026-10-13,requires_python=>=3.10;pure_python=True
+benign,main,pyphen,0.18.1,pypi_top,537,2026-08-14,requires_python=>=3.10;pure_python=True
+benign,main,pdfplumber,0.11.10,pypi_top,435,2026-06-15,requires_python=>=3.8;pure_python=True
+benign,main,django-tables2,3.0.1,pypi_top,4210,2026-08-30,requires_python=>=3.11;pure_python=True
+benign,main,aiohttp-client-cache,0.15.0,pypi_top,3917,2026-10-07,requires_python=>=3.11;pure_python=True
+benign,main,signxml,5.3.0,pypi_top,2234,2026-11-12,requires_python=>=3.9;pure_python=True
+benign,main,ffmpy,1.0.0,pypi_top,2467,2025-11-11,requires_python=>=3.9;pure_python=True
+benign,main,opentelemetry-instrumentation-aws-lambda,0.66b2,pypi_top,2131,2026-10-29,requires_python=>=3.10;pure_python=True
+benign,main,types-boto3-kms,1.44.4,pypi_top,4609,2026-11-17,requires_python=>=3.9;pure_python=True
+benign,main,oletools,0.60.2,pypi_top,1204,2024-07-02,requires_python=;pure_python=True
+benign,main,zipfile36,0.1.3,pypi_top,3537,2016-10-16,requires_python=;pure_python=True
+benign,main,pyasynchat,1.0.5,pypi_top,4331,2026-01-05,requires_python=;pure_python=True
+benign,main,django-rq,4.2.0,pypi_top,4555,2026-08-30,requires_python=>=3.10;pure_python=True
+benign,main,utm,0.9.0,pypi_top,4348,2026-07-27,requires_python=>=3.10;pure_python=True
+benign,main,shrub-py,3.11.0,pypi_top,3318,2026-06-04,requires_python=>=3.8.1;pure_python=True
+benign,main,open-clip-torch,4.2.2,pypi_top,2942,2026-11-10,requires_python=>=3.9;pure_python=True
+benign,main,cyclopts,5.5.2,pypi_top,341,2026-11-16,requires_python=>=3.11;pure_python=True
+benign,main,pytoolconfig,1.3.1,pypi_top,3927,2024-01-11,requires_python=>=3.8;pure_python=True
+benign,main,unitycatalog-client,0.7.0,pypi_top,4912,2026-10-11,requires_python=>=3.9;pure_python=True
+benign,main,mdx-truly-sane-lists,1.3,pypi_top,3849,2022-07-19,requires_python=;pure_python=True
+benign,main,django-cte,5.0.1,pypi_top,4603,2026-10-27,requires_python=>=3.10;pure_python=True
+benign,main,wassima,2.1.5,pypi_top,3579,2026-10-22,requires_python=>=3.7;pure_python=True
+benign,main,uiautomator2,3.7.1,pypi_top,4827,2026-10-23,"requires_python=<4.0,>=3.8;pure_python=True"
+benign,main,azure-mgmt-privatedns,2.0.0,pypi_top,2206,2026-07-29,requires_python=>=3.10;pure_python=True
+benign,main,propcache,0.5.4,pypi_top,61,2026-09-16,requires_python=>=3.10;pure_python=True
+benign,main,mypy-boto3-ecr,1.44.5,pypi_top,2061,2026-11-18,requires_python=>=3.9;pure_python=True
+benign,main,publication,0.0.3,pypi_top,1375,2019-01-15,requires_python=;pure_python=True
+benign,main,livekit-protocol,2.0.1,pypi_top,1447,2026-11-16,requires_python=>=3.9.0;pure_python=True
+benign,main,types-aiobotocore-ecs,3.10.0,pypi_top,4145,2026-10-24,requires_python=>=3.9;pure_python=True
+benign,main,streamlit,1.67.0,pypi_top,759,2026-11-05,requires_python=>=3.11;pure_python=True
+benign,main,culsans,0.11.0,pypi_top,2177,2025-12-31,requires_python=>=3.8;pure_python=True
+benign,main,dbt-postgres,1.11.0,pypi_top,1786,2026-07-16,requires_python=>=3.10.0;pure_python=True
+benign,main,locust,2.47.0,pypi_top,1221,2026-10-21,requires_python=>=3.11;pure_python=True
+benign,main,descript-audiotools,0.7.2,pypi_top,4831,2023-07-19,requires_python=;pure_python=True
+benign,main,lunardate,0.3.0,pypi_top,3913,2026-07-07,requires_python=>=3.7;pure_python=True
+benign,main,flask-admin,2.2.1,pypi_top,3792,2026-09-21,requires_python=>=3.10;pure_python=True
+benign,main,presidio-anonymizer,2.2.366,pypi_top,2302,2026-10-27,"requires_python=<3.15,>=3.11;pure_python=True"
+benign,main,paddlex,3.7.2,pypi_top,4252,2026-06-25,requires_python=>=3.8;pure_python=True
+benign,main,python-memcached,1.62,pypi_top,4442,2024-01-14,requires_python=;pure_python=True
+benign,main,mongomock,4.3.0,pypi_top,1331,2024-11-16,requires_python=;pure_python=True
+benign,main,django-picklefield,3.4.0,pypi_top,4013,2025-11-27,requires_python=>=3.10;pure_python=True
+benign,main,capi-param-builder-python,1.3.2,pypi_top,2612,2026-09-16,requires_python=;pure_python=True
+benign,main,better-profanity,0.7.0,pypi_top,3298,2020-11-02,requires_python===3.*;pure_python=True
+benign,main,nab-markersets,0.0.30,pypi_top,2927,2026-11-15,requires_python=>=3.10;pure_python=True
+benign,main,polars,2.1.0,pypi_top,396,2026-10-25,requires_python=>=3.11;pure_python=True
+benign,main,suds-community,1.2.0,pypi_top,2497,2024-08-24,requires_python=>=3.7;pure_python=True
+benign,main,mirakuru,3.1.0,pypi_top,1861,2026-11-03,requires_python=>=3.11;pure_python=True
+benign,main,pcodedmp,1.2.6,pypi_top,1214,2019-07-30,requires_python=;pure_python=True
+benign,main,purgatory,3.0.2,pypi_top,4854,2026-11-11,requires_python=>=3.11;pure_python=True
+benign,main,gviz-api,1.10.0,pypi_top,4158,2021-10-14,requires_python=;pure_python=True
+benign,main,iso8601,2.1.0,pypi_top,1180,2023-10-03,"requires_python=>=3.7,<4.0;pure_python=True"
+benign,main,django-anymail,15.2,pypi_top,2183,2026-09-05,requires_python=>=3.10;pure_python=True
+benign,main,mteb,2.27.20,pypi_top,4828,2026-11-20,"requires_python=<3.15,>=3.11;pure_python=True"
+benign,main,apache-airflow-providers-openlineage,2.21.0,pypi_top,4038,2026-11-01,requires_python=>=3.11;pure_python=True
+benign,main,types-pygments,2.21.0.20261115,pypi_top,2439,2026-11-15,requires_python=>=3.10;pure_python=True
+benign,main,azure-mgmt-mysqlflexibleservers,1.0.0,pypi_top,2581,2025-11-18,requires_python=>=3.9;pure_python=True
+benign,main,cibuildwheel,4.3.5,pypi_top,4969,2026-10-27,requires_python=>=3.11;pure_python=True
+benign,main,unearth,0.19.0,pypi_top,3216,2026-10-27,requires_python=>=3.10;pure_python=True
+benign,main,publicsuffix2,2.20191221,pypi_top,1678,2019-12-21,requires_python=;pure_python=True
+benign,main,pytest-reportportal,5.6.13,pypi_top,4942,2026-10-26,requires_python=;pure_python=True
+benign,main,simple-parsing,0.1.9,pypi_top,2890,2026-07-27,requires_python=>=3.9;pure_python=True
+benign,main,mf2py,2.0.2,pypi_top,4459,2026-09-18,requires_python=>=3.8;pure_python=True
+benign,main,rpmfile,2.2.1,pypi_top,4378,2026-05-06,requires_python=>=3.10;pure_python=True
+benign,main,fredapi,0.5.2,pypi_top,3972,2024-05-05,requires_python=;pure_python=True
+benign,main,types-greenlet,3.5.0.20260518,pypi_top,4001,2026-05-18,requires_python=>=3.10;pure_python=True
+benign,main,pydantic-evals,2.71.0,pypi_top,1240,2026-11-19,requires_python=>=3.11;pure_python=True
+benign,main,arxiv,4.1.0,pypi_top,1751,2026-11-13,requires_python=>=3.11;pure_python=True
+benign,main,trailrunner,1.4.0,pypi_top,3463,2023-03-27,requires_python=>=3.7;pure_python=True
+benign,main,apache-airflow-providers-microsoft-fabric,0.1.1,pypi_top,3901,2026-04-25,requires_python=>=3.8;pure_python=True
+benign,main,inngest,0.5.20,pypi_top,3760,2026-11-02,requires_python=>=3.10;pure_python=True
+benign,main,cli-exit-tools,1.2.7,pypi_top,3508,2024-10-02,requires_python=>=3.8.0;pure_python=True
+benign,main,asciitree,1.0.0,pypi_top,3915,2026-10-25,requires_python=;pure_python=True
+benign,main,robotframework-pythonlibcore,4.6.0,pypi_top,3788,2026-05-14,"requires_python=<4,>=3.10;pure_python=True"
+benign,main,keras-applications,1.0.8,pypi_top,2110,2019-05-30,requires_python=;pure_python=True
+benign,main,swagger-spec-validator,3.0.4,pypi_top,4896,2024-06-27,requires_python=>=3.8;pure_python=True
+benign,main,multivolumefile,0.2.3,pypi_top,1218,2021-04-29,requires_python=>=3.6;pure_python=True
+benign,main,logfury,1.0.1,pypi_top,4794,2021-10-23,requires_python=;pure_python=True
+benign,main,html2text,2025.4.15,pypi_top,1090,2025-04-15,requires_python=>=3.9;pure_python=True
+benign,main,plotly-express,0.4.1,pypi_top,4499,2019-08-07,requires_python=;pure_python=True
+benign,main,dash,4.5.1,pypi_top,1434,2026-11-19,requires_python=>=3.10;pure_python=True
+benign,main,crowdstrike-falconpy,1.6.7,pypi_top,2931,2026-11-13,requires_python=>=3.8;pure_python=True
+benign,main,jaydebeapi,1.2.3,pypi_top,1233,2020-06-12,requires_python=;pure_python=True
+benign,main,dagster,1.13.31,pypi_top,1280,2026-11-19,"requires_python=<3.15,>=3.11;pure_python=True"
+benign,main,rx,3.2.0,pypi_top,3198,2021-04-25,requires_python=>=3.6.0;pure_python=True
+benign,main,types-docutils,0.23.0.20261107,pypi_top,1942,2026-11-07,requires_python=>=3.10;pure_python=True
+benign,main,harbor-rewardkit,0.2.4,pypi_top,1623,2026-11-01,requires_python=>=3.12;pure_python=True
+benign,main,trino,0.340.0,pypi_top,967,2026-09-23,requires_python=>=3.9;pure_python=True
+benign,main,parallel-web,1.3.7,pypi_top,1920,2026-10-23,requires_python=>=3.9;pure_python=True
+benign,main,apache-libcloud,3.9.1,pypi_top,4907,2026-04-21,requires_python=>=3.10;pure_python=True
+benign,reserve,types-aiobotocore-sns,3.10.0,pypi_top,3714,2026-10-24,requires_python=>=3.9;pure_python=True
+benign,reserve,elementary-data,0.26.1,pypi_top,4318,2026-10-11,"requires_python=<3.14,>=3.10;pure_python=True"
+benign,reserve,textual,8.2.8,pypi_top,406,2026-06-30,"requires_python=<4.0,>=3.9;pure_python=True"
+benign,reserve,python-box,8.0.1,pypi_top,1741,2026-11-13,requires_python=>=3.11;pure_python=True
+benign,reserve,torchmetrics,1.9.0,pypi_top,1133,2026-03-09,requires_python=>=3.10;pure_python=True
+benign,reserve,mypy-boto3-eks,1.44.0,pypi_top,4043,2026-11-10,requires_python=>=3.9;pure_python=True
+benign,reserve,types-confluent-kafka,1.4.1,pypi_top,3952,2026-03-09,"requires_python=<3.15,>=3.9;pure_python=True"
+benign,reserve,silero-vad,6.2.3,pypi_top,2826,2026-09-23,requires_python=>=3.8;pure_python=True
+benign,reserve,hubspot-api-client,13.0.0,pypi_top,1899,2026-11-02,requires_python=>=3.7;pure_python=True
+benign,reserve,expecttest,0.3.0,pypi_top,2991,2024-12-11,"requires_python=<4.0.0,>=3.8.1;pure_python=True"
+benign,reserve,parse-type,0.6.6,pypi_top,1501,2025-08-11,"requires_python=!=3.0.*,!=3.1.*,>=2.7;pure_python=True"
+benign,reserve,scrubadub,2.0.1,pypi_top,3183,2023-09-01,requires_python=;pure_python=True
+benign,reserve,nexus-rpc,1.5.0,pypi_top,538,2026-10-28,requires_python=>=3.10;pure_python=True
+benign,reserve,openapi-spec-validator,0.9.0,pypi_top,803,2026-05-20,"requires_python=<4.0,>=3.10;pure_python=True"
+benign,reserve,openinference-instrumentation-google-adk,1.1.8,pypi_top,4930,2026-11-20,"requires_python=<3.16,>=3.10;pure_python=True"
+benign,reserve,evidently,0.7.23,pypi_top,4687,2026-09-11,requires_python=>=3.10;pure_python=True
+benign,reserve,python-hcl2,8.2.0,pypi_top,1117,2026-11-09,requires_python=>=3.8.0;pure_python=True
+benign,reserve,pycollada,0.9.3,pypi_top,3157,2026-01-24,requires_python=;pure_python=True
+benign,reserve,python-daemon,3.1.2,pypi_top,1182,2024-12-03,requires_python=>=3.7;pure_python=True
+benign,reserve,semchunk,4.1.1,pypi_top,1937,2026-06-13,requires_python=>=3.10;pure_python=True
+benign,reserve,scrapy-stealth,1.0.2,pypi_top,4769,2026-11-20,requires_python=>=3.11;pure_python=True
+benign,reserve,aws-cdk-lib,2.278.0,pypi_top,1446,2026-11-20,requires_python=>=3.10;pure_python=True
+benign,reserve,aiolimiter,1.3.0,pypi_top,1076,2026-09-07,requires_python=>=3.10;pure_python=True
+benign,reserve,pyspnego,0.12.4,pypi_top,1006,2026-10-06,requires_python=>=3.9;pure_python=True
+benign,reserve,humanize,4.17.0,pypi_top,445,2026-11-12,requires_python=>=3.11;pure_python=True
+benign,reserve,pynvml,13.0.1,pypi_top,2764,2025-09-05,requires_python=>=3.9;pure_python=True
+benign,reserve,jupyter-ydoc,4.2.1,pypi_top,4480,2026-11-02,requires_python=>=3.11;pure_python=True
+benign,reserve,types-aiobotocore,3.10.0,pypi_top,1188,2026-10-24,requires_python=>=3.9;pure_python=True
+benign,reserve,amplitude-analytics,1.3.0,pypi_top,1340,2026-10-15,"requires_python=<4,>=3.6;pure_python=True"
+benign,reserve,mpire,2.10.2,pypi_top,1851,2024-05-07,requires_python=;pure_python=True

@@ -1,0 +1,43 @@
+Package_Name,Level,pred,proba_malicious,error_type,b_install_status,Total_System_Calls,Total_Paths,Total_Entries,Direct_Dependency_Count,t_typosquat,t_typosquat_target,t_combosquat,t_install_hook,t_import_time_code,family_proxy
+abhamzufu-1.0.0.tar.gz,1,0,0.010268343464304,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,10148,23323,25,1,0,,0,1,0,abham
+aiosendletter-0.2.0.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,9956,24962,20,1,0,,0,0,0,aiose
+auclean-0.4.2.tar.gz,1,0,0.0106657200839405,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,38072,26251,14,1,0,,0,1,0,aucle
+cffi_curl-0.13.0.tar.gz,1,0,0.0071219406864615,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,unknown,2486,23466,20,2,0,,0,1,1,cffi-
+crc32fast-1.0.99.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,10061,24709,15,1,0,,0,0,1,crc32
+ctf-q21-empire-tmp-bw126916-0.0.10.tar.gz,1,0,0.0052642185357428,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,build_failed,4902,24357,15,1,0,,0,1,0,ctf-q
+dexscreener_charts-1.0.0.tar.gz,1,0,0.0059840130337395,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,40159,23747,20,5,0,,0,0,0,dexsc
+dmclc-2.1.2.tar.gz,1,0,0.0535370064398086,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,build_failed,905,22783,20,2,0,,0,1,0,dmclc
+doxer-0.1.tar.gz,1,0,0.0084152671060648,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,33612,25842,17,2,0,,0,1,0,doxer
+dt_validator-0.3.0.tar.gz,1,0,0.0082133753791747,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,unknown,2568,22800,15,1,0,,0,0,0,dt-va
+fire_eye_bcs-2.4.tar.gz,1,0,0.0077269547952419,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,50593,22294,20,3,0,,0,1,0,fire-
+ga3farifo-1.0.0.tar.gz,1,0,0.0082138660355626,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,15003,21320,33,1,0,,0,1,0,ga3fa
+get_incorrect_name_bob-0.1.0.tar.gz,1,0,0.4931114723999424,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,no_distribution,2875,23573,25,0,0,,0,0,0,get-i
+graponater-1.0.0.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,12679,24896,15,2,0,,0,0,1,grapo
+humunaiodio2443-0.3.6.tar.gz,1,0,0.0045947687385924,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,23518,21402,35,2,0,,0,1,0,humun
+index_forum-2.5.4.tar.gz,1,0,0.0050210924809401,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,133143,24299,18,2,0,,0,0,0,index
+jsonreq_ase-0.0.3.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,11481,24539,15,2,0,,0,0,0,jsonr
+m5tlprovetomegz-0.1.0.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,9879,24367,20,1,0,,0,0,0,m5tlp
+malpkgv2_0-0.1.0.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,9983,23410,20,1,0,,0,0,0,malpk
+mcp_runcmd_server-1.0.tar.gz,1,0,0.1219585532936677,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,no_distribution,1489,23021,10,0,0,,0,0,0,mcp-r
+my_fun_tools-0.1.1.tar.gz,1,0,0.0045947687385924,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,23396,26790,30,2,0,,0,1,0,my-fu
+myproject_bola-1.0.0.tar.gz,1,0,0.010513221957222,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,no_distribution,4680,23337,15,5,0,,0,0,0,mypro
+nerfstudio_gs-99.0.2.tar.gz,1,0,0.0094189963075361,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,14466,24338,20,1,0,,0,1,0,nerfs
+new_sql-0.6.tar.gz,1,0,0.0077269547952419,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,129937,22931,20,1,0,,0,0,0,new-s
+polymarkets_sdk-1.0.0.tar.gz,1,0,0.0041759550276905,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,25993,23970,30,2,0,,0,0,0,polym
+prosocks-1.0.0.tar.gz,1,0,0.0048993279098271,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,10208,24387,20,1,1,pysocks,0,0,0,proso
+req_ase-0.0.3.tar.gz,1,0,0.0113362642151825,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,12299,24482,20,2,0,,0,0,0,req-a
+rtcpy-1.6.3.tar.gz,1,0,0.0162395673311099,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,no_distribution,1973,22913,15,1,0,,0,0,0,rtcpy
+scan_checker-0.1.0.tar.gz,1,0,0.009134014699983,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,36886,22641,20,3,0,,0,1,0,scan-
+sisaws-2.1.6.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,10249,22543,20,1,0,,0,0,0,sisaw
+sodha-4.0.0.tar.gz,1,0,0.0381196597997866,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,unknown,14352,22317,15,5,0,,0,0,0,sodha
+talbat-1.0.0.tar.gz,1,0,0.0113362642151825,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,12887,24607,15,2,0,,0,0,1,talba
+telethon_pro_safe-3.0.2.tar.gz,1,0,0.0103870697061194,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,unknown,65262,21075,13,5,0,,1,0,0,telet
+triple_equals-10.0.1.tar.gz,1,0,0.0048407197609074,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,10354,24582,15,1,0,,0,0,0,tripl
+tronlinknet-0.1.0.tar.gz,1,0,0.0073494885603147,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,10147,22382,15,1,0,,0,0,0,tronl
+vcdiff-py-2.1.0.tar.gz,1,0,0.0044395896003185,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,3718,24031,15,1,0,,0,0,0,vcdif
+vfat_ai-0.3.151.tar.gz,1,0,0.016950577756466,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,unknown,2546,23295,15,1,0,,0,0,0,vfat-
+walletsutils-0.1.0.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,9926,23907,20,1,0,,0,0,0,walle
+web3-request-1.7.53.tar.gz,1,0,0.009134014699983,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,84141,23376,13,31,0,,0,1,0,web3-
+web3_checksums-2.0.tar.gz,1,0,0.0224172980141209,FN-A cai dat khong thanh cong -> trace khong co hanh vi cai dat,build_failed,41708,22550,35,2,0,,0,0,0,web3-
+websetup-0.1.0.tar.gz,1,0,0.0061438550738088,FN-E co dependency that -> duong tat 'co dependency => lanh' cua model,success,9960,24091,15,1,0,,0,0,0,webse
+langchain-litellm,0,1,0.7500282422366411,"FP-B cai that bai/timeout, log bat thuong",no_distribution,545,20695,10,0,0,,1,0,0,langc

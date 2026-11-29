@@ -1,0 +1,6 @@
+36 dac trung (so + n-gram)   | bai bao: 100 cay, depth 8, sqrt  | so cot 52910 | acc 0.9038 f1 0.8979 (0s)
+36 dac trung (so + n-gram)   | depth 16                         | so cot 52910 | acc 0.9295 f1 0.9261 (1s)
+36 dac trung (so + n-gram)   | depth khong gioi han             | so cot 52910 | acc 0.9491 f1 0.9478 (3s)
+36 dac trung (so + n-gram)   | depth 8, max_features=0.3        | so cot 52910 | acc 0.9673 f1 0.9671 (7s)
+36 dac trung (so + n-gram)   | depth khong gioi han, 300 cay    | so cot 52910 | acc 0.9486 f1 0.9472 (8s)
+(Phan sau cua lan chay nay - thu them mot bo cot dau vao khac - dung vi loi "empty vocabulary"; da cat traceback. 5 dong tren khop results/diag_rf.csv.)

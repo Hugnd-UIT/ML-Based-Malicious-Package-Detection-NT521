@@ -1,0 +1,6 @@
+package,archive_path,class,source,sha256
+randar303-0.1.1.tar.gz,/home/dysec/analysis/archives/randar303-0.1.1.tar.gz,malicious,pypi_malregistry,95b8c68417bc035a6a14431fd61dce47e8bb6c1bbc16a5e789082052e28361cf
+get_incorrect_name_bob-0.1.0.tar.gz,/home/dysec/analysis/archives/get_incorrect_name_bob-0.1.0.tar.gz,malicious,pypi_malregistry,b75cd4cd2a84c1c86151ae9a21feb3f837a7fb8e0d5fe7ad09c10a5cea862443
+atlasctf_21_prod_14-99.99.99.1.tar.gz,/home/dysec/analysis/archives/atlasctf_21_prod_14-99.99.99.1.tar.gz,malicious,pypi_malregistry,87c497c6c6fcd4c93015d8d5250446949411fbe48dd3b1fa551deb2fa429bffe
+mcp_runcmd_server-1.0.tar.gz,/home/dysec/analysis/archives/mcp_runcmd_server-1.0.tar.gz,malicious,pypi_malregistry,bf31d0d44d9095b6968d54bcf6fb0d959364df6925c330a7140158b195a8e39f
+nukecount-0.1.1.tar.gz,/home/dysec/analysis/archives/nukecount-0.1.1.tar.gz,malicious,pypi_malregistry,7d8380ba32bd4261070f0499013adbf6ff1773f5fd9bfde5e13319973a344247

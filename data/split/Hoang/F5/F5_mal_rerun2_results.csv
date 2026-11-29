@@ -1,6 +1,0 @@
-Package_Name,Status,Probe_Died,Attach_Delay,Install_Seconds,Extract_Seconds,Predict_Seconds,Trace_Bytes,Random-Forest,Var-drop_g1g2,Var-drop_g1g2g3
-parseweb-2.tar.gz,Success,none,0.75,1.16,0.035,0.0956,3023675,0.925,0.6252,0.462
-sherms-1.0.tar.gz,Failed,none,0.20,3.73,0.041,0.1019,7275107,0.8481,0.6667,0.6161
-beauitfulsoup-0.1.tar.gz,Success,strace,,0.75,0.046,0.0974,3035987,0.9164,0.8706,0.728
-private-library-dont-install-3.3.1.tar.gz,Success,strace,,0.95,0.035,0.0917,2917077,0.8994,0.8187,0.7126
-beautifusloup4-0.1.tar.gz,Success,none,0.63,1.08,0.034,0.0938,2878087,0.8652,0.61,0.4695

@@ -1,0 +1,86 @@
+Hướng nghiên cứu/thực nghiệm
+    Tái lập thiết kế thu thập hành vi cài đặt package trong môi trường cô lập bằng telemetry kernel/user-space (ví dụ system call, network, resource và directory access), rồi xây baseline ML từ các đặc trưng đo được. Đối chiếu phân tích động với metadata/static baseline; phân tầng theo typosquatting, hành vi cài đặt, truy cập file/network, package benign có install hooks và family/kiểu hành vi để xác định khi nào trace động giúp ích hoặc gây nhiễu. Tập trung phân tích tác động của OS, thời gian chạy, dependency và sandbox tới quan sát.
+Yêu cầu sản phẩm nghiên cứu
+    Sandbox/harness tái lập với mạng bị vô hiệu hóa hoặc giả lập, quy trình thu trace, schema feature và notebook/model baseline; báo cáo detection metrics, false negatives, latency sau trích xuất đặc trưng và chi phí thu thập. Phân tích trace theo hành vi, trường hợp chưa kích hoạt, nhầm workload benign và giới hạn của dữ liệu/split; nêu rõ install-time monitoring có thể bỏ sót hành vi trì hoãn hoặc chỉ xuất hiện sau cài đặt. Không chạy package độc hại trên máy thật.
+Dataset mới (tùy chọn)
+    Tùy chọn, không bắt buộc. Nếu tạo dữ liệu, chỉ cần tập vừa phải trace package benign và mô phỏng an toàn hoặc dữ liệu công khai đã được phép; ghi cấu hình OS/sandbox, thời lượng, nhãn, nguồn và các giới hạn quan sát.
+Rubric
+    1. Hiểu đối tượng mã độc và câu hỏi nghiên cứu
+        Yêu cầu đạt
+            Mô tả đúng loại mã độc/kỹ thuật, mục tiêu, hành vi, bề mặt quan sát, threat model và câu hỏi nghiên cứu.
+        Mức khá/giỏi
+            Phân biệt được benign/malicious, family/variant, TTP và điều kiện kích hoạt; chỉ ra các điểm có thể gây nhầm lẫn.
+        Minh chứng bắt buộc
+            Concept map, threat model, định nghĩa nhãn, bảng đặc trưng.
+
+        Lỗi thường gặp
+            Chỉ mô tả thuật toán mà không hiểu mẫu mã độc hoặc hành vi cần phát hiện.
+
+        Nguyên tắc chấm
+            Không đạt mức hiểu đối tượng thì không thể đạt điểm tối đa toàn bài.
+
+    2. Tái lập phương pháp nghiên cứu
+        Yêu cầu đạt
+            Cài đặt/hiện thực được pipeline chính: dữ liệu, tiền xử lý, feature/model, baseline, protocol và metric.
+
+        Mức khá/giỏi
+            Tái lập được kết quả gần hợp lý; có ablation, sensitivity hoặc kiểm tra seed/phiên bản.
+
+        Minh chứng bắt buộc
+            Repository/code, config môi trường, notebook/log, bảng so sánh với bài gốc.
+
+        Lỗi thường gặp
+            Đổi dataset/metric nhưng vẫn tuyên bố là tái lập; thiếu baseline hoặc leakage control.
+
+        Nguyên tắc chấm
+            Phân biệt rõ kết quả tái lập, kết quả cải tiến và kết quả không tái lập.
+
+    3. Dataset mới và chất lượng dữ liệu
+        Yêu cầu đạt
+            Nếu nhóm chọn đóng góp dữ liệu: bổ sung dataset/artifact quy mô vừa phải, có nguồn, nhãn, schema, license và chia tập phù hợp; nếu không chọn, phải phân tích sâu dataset gốc, bias, leakage và giới hạn.
+
+        Mức khá/giỏi
+            Có provenance, data card, kiểm tra trùng lặp, mất cân bằng, temporal/cross-family split hoặc artifact tái lập; không chấm theo số lượng lớn.
+
+        Minh chứng bắt buộc
+            Dataset hoặc manifest, schema, label guide, data card, script thu thập/làm sạch.
+
+        Lỗi thường gặp
+            Thu thập mẫu không rõ nguồn; nhãn tùy tiện; train/test leakage; không mô tả an toàn pháp lý.
+
+        Nguyên tắc chấm
+            Dataset là tùy chọn có điều kiện; chất lượng và mức liên quan quan trọng hơn quy mô.
+
+    4. Thực nghiệm, phân tích và phản biện
+        Yêu cầu đạt
+            Báo cáo Precision/Recall/F1/FPR hoặc metric phù hợp; phân tích lỗi, false positive/negative và giới hạn.
+
+        Mức khá/giỏi
+            Có statistical variation, confidence interval/seed, cross-dataset hoặc temporal evaluation; phân tích threat-to-validity.
+
+        Minh chứng bắt buộc
+            Bảng kết quả, confusion matrix, error taxonomy, limitation/threats to validity.
+
+        Lỗi thường gặp
+            Chỉ báo accuracy; không phân tích lỗi hoặc điều kiện thất bại.
+
+        Nguyên tắc chấm
+            Ưu tiên tính trung thực và khả năng giải thích hơn con số cao.
+
+    5. Tái lập, đạo đức và trình bày
+        Yêu cầu đạt
+            Người khác có thể chạy lại ở mức hợp lý; tuân thủ an toàn mẫu mã độc, license và không phát tán payload.
+
+        Mức khá/giỏi
+            Có container/VM, README đầy đủ, checksum, artifact và demo tái chạy độc lập.
+
+        Minh chứng bắt buộc
+            README, environment, checksum, snapshot/rollback, báo cáo và thuyết trình.
+
+        Lỗi thường gặp
+            Đưa mẫu nguy hiểm lên nơi công khai; thiếu hướng dẫn hoặc không thể tái chạy.
+
+        Nguyên tắc chấm
+            Vi phạm an toàn nghiêm trọng có thể không công nhận kết quả dù điểm kỹ thuật cao.
+
+Dataset Research Track là tùy chọn; nếu thực hiện, quy mô vừa phải là đủ. Với ML/DL, bắt buộc có error analysis và nêu trường hợp hệ thống chạy không tốt; điểm số mô hình không thay thế cho việc hiểu rõ đối tượng mã độc.						

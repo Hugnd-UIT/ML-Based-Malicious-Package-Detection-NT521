@@ -1,0 +1,285 @@
+{
+  "c04": {
+    "setup": 68,
+    "pyproject": 54,
+    "both": 9,
+    "none": 4
+  },
+  "c15": {
+    "median": 4.0,
+    "over30": 32
+  },
+  "c17": {
+    "A": [
+      40,
+      5
+    ],
+    "B": [
+      29,
+      12
+    ]
+  },
+  "c18": {
+    "A": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        90,
+        45
+      ]
+    ],
+    "B": [
+      [
+        0.9791666666666666,
+        0.0
+      ],
+      [
+        96,
+        39
+      ]
+    ]
+  },
+  "c19": {
+    "pre_med": 0.9728547184509785,
+    "post_med": 0.00632530115399205
+  },
+  "c22": {
+    "zero_out": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        111
+      ],
+      [
+        94,
+        111
+      ],
+      [
+        94,
+        111
+      ]
+    ],
+    "labels": [
+      "không đổi",
+      "TCP (5 cột)",
+      "Install (3 cột dependency)",
+      "Install + TCP"
+    ],
+    "os_n": 209,
+    "os_flip": 0,
+    "os_p": 1.0
+  },
+  "c14_thien-lech-qut": {
+    "file": "1_Hung/hinh/c14_thien-lech-qut.png",
+    "pixels": [
+      2000,
+      1080
+    ],
+    "malicious": {
+      "k": 1,
+      "n": 7127,
+      "rate": 0.00014
+    },
+    "benign": {
+      "k": 3597,
+      "n": 7144,
+      "rate": 0.503499
+    },
+    "ratio_benign_to_malicious": 3588.4
+  },
+  "c20_chi-phi-do-tre": {
+    "file": "2_Ngo-Xuan-Minh-Hoang/hinh/c20_chi-phi-do-tre.png",
+    "pixels": [
+      2240,
+      1080
+    ],
+    "runA": {
+      "extract_median_ms": 220.75,
+      "extract_p95_ms": 2850.87,
+      "predict_median_ms": 8.35,
+      "trace_avg_s_per_pkg": 121.07,
+      "trace_total_hours_270": 9.08
+    },
+    "runB": {
+      "extract_median_ms": 74.6,
+      "extract_p95_ms": 2260.05,
+      "predict_median_ms": 8.3,
+      "trace_avg_s_per_pkg": 135.69,
+      "trace_total_hours_270": 10.18
+    }
+  },
+  "c24_chua-kich-hoat-ttp": {
+    "file": "2_Ngo-Xuan-Minh-Hoang/hinh/c24_chua-kich-hoat-ttp.png",
+    "pixels": [
+      2320,
+      1120
+    ],
+    "install_failed": {
+      "runA": {
+        "failed_n": 19,
+        "total_mal": 135,
+        "failed_rate": 0.1407,
+        "pred_mal_n": 14,
+        "pred_mal_rate": 0.7368
+      },
+      "runB": {
+        "failed_n": 37,
+        "total_mal": 135,
+        "failed_rate": 0.2741,
+        "pred_mal_n": 25,
+        "pred_mal_rate": 0.6757
+      }
+    },
+    "ttp_strata": {
+      "PoC/CTF (theo ten)": {
+        "runA": {
+          "k": 12,
+          "n": 13,
+          "recall": 0.923
+        },
+        "runB": {
+          "k": 12,
+          "n": 13,
+          "recall": 0.923
+        }
+      },
+      "dependency confusion (version>=99)": {
+        "runA": {
+          "k": 7,
+          "n": 8,
+          "recall": 0.875
+        },
+        "runB": {
+          "k": 7,
+          "n": 8,
+          "recall": 0.875
+        }
+      },
+      "combosquat": {
+        "runA": {
+          "k": 6,
+          "n": 7,
+          "recall": 0.857
+        },
+        "runB": {
+          "k": 6,
+          "n": 7,
+          "recall": 0.857
+        }
+      },
+      "typosquat": {
+        "runA": {
+          "k": 4,
+          "n": 5,
+          "recall": 0.8
+        },
+        "runB": {
+          "k": 4,
+          "n": 5,
+          "recall": 0.8
+        }
+      },
+      "goi ve may chu ngoai (IP la)": {
+        "runA": {
+          "k": 9,
+          "n": 13,
+          "recall": 0.692
+        },
+        "runB": {
+          "k": 9,
+          "n": 12,
+          "recall": 0.75
+        }
+      }
+    }
+  },
+  "c29_bo-dep-that-bai": {
+    "file": "3_Khanh-Dang/hinh/c29_bo-dep-that-bai.png",
+    "pixels": [
+      2320,
+      1120
+    ],
+    "os_benign_fpr": {
+      "E0-clean": {
+        "runB": {
+          "fp": 0,
+          "n": 116,
+          "fpr": 0.0
+        },
+        "runA": {
+          "fp": 0,
+          "n": 121,
+          "fpr": 0.0
+        },
+        "paired_onlyA_mal": 0,
+        "paired_n": 111,
+        "mcnemar_p": 1.0
+      },
+      "E1": {
+        "runB": {
+          "fp": 4,
+          "n": 116,
+          "fpr": 0.0345
+        },
+        "runA": {
+          "fp": 92,
+          "n": 121,
+          "fpr": 0.7603
+        },
+        "paired_onlyA_mal": 85,
+        "paired_n": 111,
+        "mcnemar_p": 5.169878828456423e-26
+      },
+      "E2": {
+        "runB": {
+          "fp": 9,
+          "n": 116,
+          "fpr": 0.0776
+        },
+        "runA": {
+          "fp": 81,
+          "n": 121,
+          "fpr": 0.6694
+        },
+        "paired_onlyA_mal": 71,
+        "paired_n": 111,
+        "mcnemar_p": 3.091670257478196e-20
+      }
+    },
+    "counterfactual_8": {
+      "E0-clean": {
+        "pre_caught": 8,
+        "cf_caught": 0,
+        "pre_proba_median": 0.9729,
+        "cf_proba_median": 0.0063,
+        "swap_only_direct_dep_caught": 0,
+        "swap_only_syscall_caught": 8
+      },
+      "E1": {
+        "pre_caught": 8,
+        "cf_caught": 0,
+        "pre_proba_median": 0.8192,
+        "cf_proba_median": 0.1076,
+        "swap_only_direct_dep_caught": 8,
+        "swap_only_syscall_caught": 0
+      },
+      "E2": {
+        "pre_caught": 8,
+        "cf_caught": 0,
+        "pre_proba_median": 0.7819,
+        "cf_proba_median": 0.1475,
+        "swap_only_direct_dep_caught": 8,
+        "swap_only_syscall_caught": 0
+      }
+    },
+    "syscall_median_pre_post": [
+      1445.5,
+      27754.5
+    ]
+  }
+}

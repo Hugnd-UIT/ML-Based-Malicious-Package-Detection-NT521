@@ -1,0 +1,8 @@
+T(s) | N doc | recall | N lanh | FPR
+  30 |   135 |  69.6% |    135 | 0.7%
+  60 |   135 |  69.6% |    135 | 0.7%
+  90 |   135 |  69.6% |    135 | 0.7%
+ 120 |   135 |  69.6% |    135 | 0.7%
+Thoi gian strace thuc te moi goi (T=120): trung vi 4s, p95 97s, max 110s -> neu nho hon cac moc T thi cat khong doi gi
+KIEM TRA T=120: 270/270 goi cho feature trung ban goc
+-> results/window_exp_runB.csv

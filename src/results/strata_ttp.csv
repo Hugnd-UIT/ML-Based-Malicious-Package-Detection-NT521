@@ -1,0 +1,13 @@
+run,nhom,n,bat_duoc,recall,ci_lo,ci_hi
+runA,typosquat,5,4,0.8,0.376,0.964
+runA,combosquat,7,6,0.857,0.487,0.974
+runA,dependency confusion (version>=99),8,7,0.875,0.529,0.978
+runA,PoC/CTF (theo ten),13,12,0.923,0.667,0.986
+runA,goi ve may chu ngoai (IP la),13,9,0.692,0.424,0.873
+runA,tat ca goi doc,135,90,0.667,0.584,0.741
+runB,typosquat,5,4,0.8,0.376,0.964
+runB,combosquat,7,6,0.857,0.487,0.974
+runB,dependency confusion (version>=99),8,7,0.875,0.529,0.978
+runB,PoC/CTF (theo ten),13,12,0.923,0.667,0.986
+runB,goi ve may chu ngoai (IP la),12,9,0.75,0.468,0.911
+runB,tat ca goi doc,135,94,0.696,0.614,0.768

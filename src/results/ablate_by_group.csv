@@ -1,0 +1,10 @@
+nhom_doi,E0-clean,E1,E2
+(khong doi gi - PRE),8,8,8
+Direct_Dependency_Count (1 cot),0,8,8
+Install 3 cot,0,8,8
+SysCall (6 cot dem),8,0,0
+Opensnoop (7 cot duong dan),8,4,4
+Filetop (2 cot + 3 text),8,8,8
+TCP (4 cot + 1 text),8,8,8
+Pattern (10 text),8,8,8
+(doi het - CF),0,0,0

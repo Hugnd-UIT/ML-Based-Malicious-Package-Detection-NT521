@@ -1,0 +1,4 @@
+Package_Name,Level_pred,proba_malicious,partial,install_status
+cowsay,0,0.15855631773048826,False,success
+six,0,0.1931887129366178,False,success
+colorama,0,0.16313244520603376,False,unknown

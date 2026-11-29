@@ -1,0 +1,8 @@
+S0 loai tru: 6571 ten doc + 7383 ten lanh cua tac gia (PEP 503) = 13929
+Registry: 12300 file .tar.gz, 10563 ten; 23 commit tu 2024-12-01, them 1561 file .tar.gz
+DOC ung vien moi (them tu 2024-12-01, khong trung S0): 1189 ten
+DOC chon 165 (bo 43 cung cum voi tap train, 15 trung cum da chon)
+LANH chon 165 tu top 5000 (cap nhat 2026-11-01 06:41:05); bo 45 ten trung S0/registry, 6 goi khong co sdist, 34 goi khong thuan Python
+  Luu y: dependency cua goi lanh van co the can build C (vd goi phu thuoc numpy) - ty le fail/timeout phai do o pilot va ghi bao cao (09 muc 2.3).
+KIEM GIAO: doc^S0=0  lanh^S0=0  doc^lanh=0
+Goi mang moi trong lan chay nay: 0 (con lai lay tu cache C:\Users\LENOVO\Desktop\HK-2026-2027\NT230_Cơ chế hoạt động của mã độc\DOAN\TaiLapDySec\SanPhamTaiLap\selection\cache)

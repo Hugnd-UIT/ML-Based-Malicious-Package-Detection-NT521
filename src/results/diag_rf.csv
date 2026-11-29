@@ -1,0 +1,6 @@
+dau_vao,cau_hinh,so_cot,test_acc,f1
+36 dac trung (so + n-gram),"bai bao: 100 cay, depth 8, sqrt",52910,0.9038,0.8979
+36 dac trung (so + n-gram),depth 16,52910,0.9295,0.9261
+36 dac trung (so + n-gram),depth khong gioi han,52910,0.9491,0.9478
+36 dac trung (so + n-gram),"depth 8, max_features=0.3",52910,0.9673,0.9671
+36 dac trung (so + n-gram),"depth khong gioi han, 300 cay",52910,0.9486,0.9472

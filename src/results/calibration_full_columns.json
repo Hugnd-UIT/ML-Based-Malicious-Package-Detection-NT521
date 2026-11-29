@@ -1,0 +1,28 @@
+{
+  "mo_ta": "RF(10,10), TAT CA cot raw (khong rieng 36), fit_scope=all_data (leak) - mo phong dung code repo",
+  "n_numeric_cols": 48,
+  "n_text_cols": 30,
+  "n_features_final": 170674,
+  "test": {
+    "accuracy": 0.9901914992993928,
+    "precision_weighted": 0.9903804704138082,
+    "recall_weighted": 0.9901914992993928,
+    "f1_weighted": 0.9901906904050635,
+    "roc_auc": 0.9996430964913506,
+    "cohen_kappa": 0.9803834992947205,
+    "TP": 1069,
+    "TN": 1051,
+    "FP": 21,
+    "FN": 0
+  },
+  "paper_checksum": {
+    "test_acc": 0.9599,
+    "f1": 0.9602,
+    "roc_auc": 0.9937,
+    "TP": 1038,
+    "TN": 1017,
+    "FP": 34,
+    "FN": 52
+  },
+  "ket_luan": "Dung TOAN BO cot raw cho ra ket qua gan voi moc cua bai hon nhieu so voi chi dung 36 cot da chon (04-BANG-36-FEATURE.md). Day la bang chung repo THAT khong gioi han theo 36 feature nhu bai bao mo ta - mot sai lech moi phat hien qua thuc nghiem, chua duoc ghi trong 03/07."
+}

@@ -1,0 +1,44 @@
+Da ghi 270 goi (135 doc, 135 lanh) -> results/runA_dataset.csv
+Artifact: artifacts/pipeline_E0-clean_GB.pkl
+  variant=E0-clean model=GradientBoostingClassifier n_features=52910 fit_scope=train_only
+Da ghi: results/runA_scored_E0-clean.csv
+                         Package_Name  Level_true  Level_pred  proba_malicious  partial install_status
+               abhamzufu-1.0.0.tar.gz           1           0         0.011104    False        success
+                aet_test-1.0.1.tar.gz           1           1         0.982944    False        success
+           aiosendletter-0.2.0.tar.gz           1           0         0.016012    False        success
+               anku2_rce-0.0.1.tar.gz           1           1         0.984505    False        success
+           anthropic_sdk-0.1.0.tar.gz           1           1         0.988486    False        success
+      ariadne_federation-1.0.0.tar.gz           1           1         0.985251    False        success
+              ateslassia-3.0.0.tar.gz           1           1         0.909953    False   build_failed
+atlasctf_21_prod_14-99.99.99.1.tar.gz           1           1         0.975975    False   build_failed
+                 auclean-0.4.2.tar.gz           1           0         0.015646    False        success
+               baidubsrc-0.0.1.tar.gz           1           1         0.995115    False        success
+Artifact: artifacts/pipeline_E1_GB.pkl
+  variant=E1 model=GradientBoostingClassifier n_features=7090 fit_scope=train_only
+Da ghi: results/runA_scored_E1.csv
+                         Package_Name  Level_true  Level_pred  proba_malicious  partial install_status
+               abhamzufu-1.0.0.tar.gz           1           1         0.745628    False        success
+                aet_test-1.0.1.tar.gz           1           1         0.930496    False        success
+           aiosendletter-0.2.0.tar.gz           1           1         0.836003    False        success
+               anku2_rce-0.0.1.tar.gz           1           1         0.972037    False        success
+           anthropic_sdk-0.1.0.tar.gz           1           1         0.977159    False        success
+      ariadne_federation-1.0.0.tar.gz           1           1         0.953470    False        success
+              ateslassia-3.0.0.tar.gz           1           1         0.957071    False   build_failed
+atlasctf_21_prod_14-99.99.99.1.tar.gz           1           1         0.968289    False   build_failed
+                 auclean-0.4.2.tar.gz           1           1         0.664663    False        success
+               baidubsrc-0.0.1.tar.gz           1           1         0.986419    False        success
+Artifact: artifacts/pipeline_E2_GB.pkl
+  variant=E2 model=GradientBoostingClassifier n_features=1254 fit_scope=train_only
+Da ghi: results/runA_scored_E2.csv
+                         Package_Name  Level_true  Level_pred  proba_malicious  partial install_status
+               abhamzufu-1.0.0.tar.gz           1           1         0.782319    False        success
+                aet_test-1.0.1.tar.gz           1           1         0.965056    False        success
+           aiosendletter-0.2.0.tar.gz           1           1         0.798709    False        success
+               anku2_rce-0.0.1.tar.gz           1           1         0.951813    False        success
+           anthropic_sdk-0.1.0.tar.gz           1           1         0.970841    False        success
+      ariadne_federation-1.0.0.tar.gz           1           1         0.968038    False        success
+              ateslassia-3.0.0.tar.gz           1           1         0.984456    False   build_failed
+atlasctf_21_prod_14-99.99.99.1.tar.gz           1           1         0.975850    False   build_failed
+                 auclean-0.4.2.tar.gz           1           1         0.839175    False        success
+               baidubsrc-0.0.1.tar.gz           1           1         0.991836    False        success
+ALL_DONE

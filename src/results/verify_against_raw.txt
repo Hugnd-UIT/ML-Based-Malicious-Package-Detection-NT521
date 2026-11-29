@@ -1,0 +1,30 @@
+So goi malicious co du 5 loai log: 100
+
+So goi xu ly duoc: 100 / 100 (loi: 0)
+
+Cot                                          Khop    Ty le
+Total_System_Calls                          94/100   94.0%  <95%
+Unique_System_Calls                         94/100   94.0%  <95%
+IO_Operations                               94/100   94.0%  <95%
+File_Operations                             94/100   94.0%  <95%
+Network_Operations                          94/100   94.0%  <95%
+Time_Operations                            100/100  100.0%  OK
+Security_Operations                        100/100  100.0%  OK
+Process_Management_Operations               94/100   94.0%  <95%
+Root_DIR_Installation                      100/100  100.0%  OK
+Temporary_DIR_Installation                  46/100   46.0%  <95%
+Home_DIR_Installation                       17/100   17.0%  <95%
+User_Access                                 46/100   46.0%  <95%
+Sys_Access                                 100/100  100.0%  OK
+Etc_DIR_Installation                        68/100   68.0%  <95%
+Other_DIR_Installation                      18/100   18.0%  <95%
+Local_IP_Address_Access                      0/100    0.0%  <95%
+Remote_IP_Address_Access                     0/100    0.0%  <95%
+Local_Port_Access                           23/100   23.0%  <95%
+Remote_Port_Access                           0/100    0.0%  <95%
+Total_Dependency_Count                     100/100  100.0%  OK
+Direct_Dependency_Count                     98/100   98.0%  OK
+Indirect_Dependency_Count                   98/100   98.0%  OK
+
+Pattern_1..5 (chuoi tuyet doi)              94/100   94.0%  <95%
+Pattern_6..10 (chuoi tuyet doi)              0/100    0.0%  (khong yeu cau khop - chi bao cao, xem 06 muc 3.5)

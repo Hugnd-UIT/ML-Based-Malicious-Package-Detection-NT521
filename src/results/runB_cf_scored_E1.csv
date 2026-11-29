@@ -1,0 +1,9 @@
+Package_Name,Level_true,Level_pred,proba_malicious,partial,install_status
+cyberday26szymon_logging-0.0.1.tar.gz,1,0,0.13396404663861247,False,success
+fetch_data_api_syncapi-0.1.0.tar.gz,1,0,0.17778232580302833,False,success
+hironobunigo-1.0.tar.gz,1,0,0.18107989513986023,False,success
+ninja_core_optimizer-1.3.3.tar.gz,1,0,0.0811684330625432,False,success
+nofex-hack-0.0.1.tar.gz,1,0,0.16724172776057808,False,success
+permsupping-1.0.0.tar.gz,1,0,0.02307227781188578,False,success
+pyrogrom-0.3.tar.gz,1,0,0.020432859269291916,False,success
+pyximport-0.0.1.tar.gz,1,0,0.02307227781188578,False,success

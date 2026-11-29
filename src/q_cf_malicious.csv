@@ -1,0 +1,9 @@
+package,archive_path,class,source,sha256
+permsupping-1.0.0.tar.gz,/home/dysec/analysis/archives_cf/permsupping-1.0.0.tar.gz,malicious,counterfactual,00ec5af622d87605b62f3f779ab19a06fcaee95e860f97365b63a6a71a9692fe
+cyberday26szymon_logging-0.0.1.tar.gz,/home/dysec/analysis/archives_cf/cyberday26szymon_logging-0.0.1.tar.gz,malicious,counterfactual,f7a79e9869171e91bbf6bea21f44e0b59b699538da8ce3be78303adaa9d6e93e
+hironobunigo-1.0.tar.gz,/home/dysec/analysis/archives_cf/hironobunigo-1.0.tar.gz,malicious,counterfactual,acbf6df3c23bd5056ce2d1e6564205fc2717199033f8eb8d94ad1d2c7fd2c170
+pyrogrom-0.3.tar.gz,/home/dysec/analysis/archives_cf/pyrogrom-0.3.tar.gz,malicious,counterfactual,5a4282216933dcf2fdb108e3da9580d11006a6b3287c682c93c00b95ce1c6a62
+nofex-hack-0.0.1.tar.gz,/home/dysec/analysis/archives_cf/nofex-hack-0.0.1.tar.gz,malicious,counterfactual,41d92d1412130880a478cd984fdcb97698fd1c4ee21bcdd83b7db5e75307d88d
+fetch_data_api_syncapi-0.1.0.tar.gz,/home/dysec/analysis/archives_cf/fetch_data_api_syncapi-0.1.0.tar.gz,malicious,counterfactual,e97d54bfb970292e0fc9bc3534c664d330bef0b7781127e40af155d5bd72c9b3
+pyximport-0.0.1.tar.gz,/home/dysec/analysis/archives_cf/pyximport-0.0.1.tar.gz,malicious,counterfactual,728eff9e76f1a4637d18ddf247623639f425bf7bbf2eb61bb6c04109384ecb5b
+ninja_core_optimizer-1.3.3.tar.gz,/home/dysec/analysis/archives_cf/ninja_core_optimizer-1.3.3.tar.gz,malicious,counterfactual,7892da4850fe916d89654a2e485af2b54c8b52efb8a7ab1bf31be1701d2747ba

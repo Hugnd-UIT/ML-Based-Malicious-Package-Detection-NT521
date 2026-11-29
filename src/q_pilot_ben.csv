@@ -1,0 +1,6 @@
+package,archive_path,class,source,sha256
+pex,,benign,pypi_top,
+aiohttp-fast-zlib,,benign,pypi_top,
+h5netcdf,,benign,pypi_top,
+bump-my-version,,benign,pypi_top,
+dataclasses-json-speakeasy,,benign,pypi_top,

@@ -1,0 +1,27 @@
+==============================================================================
+DEMO  gói: pyrogrom-0.3.tar.gz   (gói độc, đã gỡ khỏi PyPI; chỉ đọc log, không chạy mã)
+==============================================================================
+
+--- NGUYÊN BẢN (0 dependency)
+[1] log thô      : log-demo\goc\pyrogrom-0.3.tar.gz
+[2] 36 đặc trưng : trích trong 67 ms
+      install_status          = success
+      Direct_Dependency_Count = 0
+      Total_Dependency_Count  = 1
+      Total_System_Calls      = 825
+[3] xác suất độc -> [4] nhãn
+      DySec-36  proba_độc = 0.9864   ->  ĐỘC   (chấm 34.3 ms)
+
+--- THÊM 2 DEPENDENCY (payload không đổi)
+[1] log thô      : log-demo\phan-chung\pyrogrom-0.3.tar.gz
+[2] 36 đặc trưng : trích trong 632 ms
+      install_status          = success
+      Direct_Dependency_Count = 2
+      Total_Dependency_Count  = 16
+      Total_System_Calls      = 28285
+[3] xác suất độc -> [4] nhãn
+      DySec-36  proba_độc = 0.0038   ->  LÀNH   (chấm 17.0 ms)
+
+==============================================================================
+KẾT LUẬN: cùng payload; thêm 2 dòng install_requires làm xác suất độc (DySec-36) tụt 0.9864 -> 0.0038.
+==============================================================================

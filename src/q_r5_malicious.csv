@@ -1,0 +1,11 @@
+package,archive_path,class,source,sha256
+abhamzufu-1.0.0.tar.gz,/home/dysec/analysis/archives/abhamzufu-1.0.0.tar.gz,malicious,pypi_malregistry,8adca0f010906259f892a9755137b8f292511d459a82545f79661cc191675283
+aet_test-1.0.1.tar.gz,/home/dysec/analysis/archives/aet_test-1.0.1.tar.gz,malicious,pypi_malregistry,939ad4691cb663af0ec458eaf354d13757a579098de66df5968e1550f6158d23
+aiosendletter-0.2.0.tar.gz,/home/dysec/analysis/archives/aiosendletter-0.2.0.tar.gz,malicious,pypi_malregistry,67f990bd6f9e915bc2c14379d9e438f61548f9a3fdf2ff135f7b715c83480163
+anku2_rce-0.0.1.tar.gz,/home/dysec/analysis/archives/anku2_rce-0.0.1.tar.gz,malicious,pypi_malregistry,c9e546de0a19c7f887e740f6acf5f5c1305c0464d4fb4ce1a52e497afc9cad51
+anthropic_sdk-0.1.0.tar.gz,/home/dysec/analysis/archives/anthropic_sdk-0.1.0.tar.gz,malicious,pypi_malregistry,88aa47608004c5485a3623a0cb6c9675dca9a08ef5da945900deed08ea5a40ed
+ariadne_federation-1.0.0.tar.gz,/home/dysec/analysis/archives/ariadne_federation-1.0.0.tar.gz,malicious,pypi_malregistry,e59552964710b2be8e14f07d27d1775d1a54f0398349307e5a873fdf9f5da057
+auclean-0.4.2.tar.gz,/home/dysec/analysis/archives/auclean-0.4.2.tar.gz,malicious,pypi_malregistry,1e9fac507af8ad6fe363da85a4d89806d92be6af309f66a9ab31625dc8cacbed
+baidubsrc-0.0.1.tar.gz,/home/dysec/analysis/archives/baidubsrc-0.0.1.tar.gz,malicious,pypi_malregistry,2cdd3074e5efed03318366f2567cd7a4ffc391e8ae01fa4eab4ef153ea5b7280
+bbranger-999.0.0.dev0.tar.gz,/home/dysec/analysis/archives/bbranger-999.0.0.dev0.tar.gz,malicious,pypi_malregistry,cc8dc7636a97237e804ea1aeb7ebdd64e1d101ca1565c3864843b04cb267b43f
+binproto-1.0.1.tar.gz,/home/dysec/analysis/archives/binproto-1.0.1.tar.gz,malicious,pypi_malregistry,c698bdee73c6ddc68262cb8933bb488c623568866a5bde039727380b266c1e76

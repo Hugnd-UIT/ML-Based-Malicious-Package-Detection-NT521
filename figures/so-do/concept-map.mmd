@@ -1,0 +1,48 @@
+flowchart TB
+    subgraph ATK["① Kẻ tấn công"]
+        A1["Soạn gói độc<br/>payload trong setup.py / build hook"]
+        A2["Chọn tên đánh lừa<br/>typosquat · combosquat · lure"]
+        A3["Đẩy version cao<br/>(dependency confusion)"]
+        A1 --> A4["Publish lên PyPI<br/>(không cần kiểm duyệt)"]
+        A2 --> A4
+        A3 --> A4
+    end
+
+    A4 --> V1
+
+    subgraph VIC["② Nạn nhân"]
+        V1["Lập trình viên / CI chạy<br/><b>pip install &lt;gói&gt;</b>"]
+        V1 --> V2{"Cơ chế kích hoạt<br/>lúc CÀI ĐẶT"}
+        V2 -->|"setup.py<br/>68/135 gói"| V3["Thực thi code tuỳ ý<br/>với quyền của người cài"]
+        V2 -->|"pyproject.toml<br/>+ build backend<br/>54/135 gói"| V3
+    end
+
+    V3 --> OBS
+
+    subgraph OBS["③ Bề mặt quan sát (cửa sổ 120 giây)"]
+        O1["strace<br/>lời gọi hệ thống"]
+        O2["opensnoop<br/>đường dẫn mở"]
+        O3["filetop<br/>khối lượng đọc/ghi"]
+        O4["tcpstates<br/>kết nối TCP"]
+        O5["pip stdout<br/>phụ thuộc, trạng thái cài"]
+    end
+
+    OBS --> F["④ Trích 36 đặc trưng<br/>22 cột số + 14 cột văn bản"]
+    F --> M["⑤ Mô hình ML<br/>GB / RF / DT / SVM"]
+    M --> D{"⑥ Phán quyết<br/>độc / lành"}
+
+    subgraph BLIND["⑦ Điểm mù — KHÔNG quan sát được"]
+        B1["Payload chỉ chạy lúc <b>import</b>,<br/>không chạy lúc cài"]
+        B2["Hành vi <b>trì hoãn</b><br/>(hẹn giờ, điều kiện môi trường)"]
+        B3["Gói <b>không cài được</b><br/>37/135 gói độc = 27,4%"]
+        B4["Kháng phân tích<br/>(phát hiện sandbox rồi im lặng)"]
+    end
+
+    V3 -.->|"nằm ngoài cửa sổ"| BLIND
+    BLIND -.->|"làm sai lệch<br/>phán quyết"| D
+
+    style ATK fill:#3a1f1f,stroke:#c0392b,color:#fff
+    style VIC fill:#3a2f1f,stroke:#d68910,color:#fff
+    style OBS fill:#1f3a2f,stroke:#27ae60,color:#fff
+    style BLIND fill:#2f2f3a,stroke:#7f8c8d,color:#fff
+    style D fill:#1f2f3a,stroke:#2980b9,color:#fff

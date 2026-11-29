@@ -1,0 +1,11 @@
+package,archive_path,class,source,sha256
+apache-airflow-providers-microsoft-fabric,,benign,pypi_top,
+apache-libcloud,,benign,pypi_top,
+array-api-compat,,benign,pypi_top,
+arxiv,,benign,pypi_top,
+aws-xray-sdk,,benign,pypi_top,
+azure-mgmt-mysqlflexibleservers,,benign,pypi_top,
+azure-mgmt-privatedns,,benign,pypi_top,
+better-profanity,,benign,pypi_top,
+bump-my-version,,benign,pypi_top,
+cibuildwheel,,benign,pypi_top,

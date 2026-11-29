@@ -1,0 +1,12 @@
+package,archive_path,class,source,sha256
+textual,,benign,pypi_top,
+types-confluent-kafka,,benign,pypi_top,
+silero-vad,,benign,pypi_top,
+parse-type,,benign,pypi_top,
+nexus-rpc,,benign,pypi_top,
+pycollada,,benign,pypi_top,
+python-daemon,,benign,pypi_top,
+pyspnego,,benign,pypi_top,
+pynvml,,benign,pypi_top,
+types-aiobotocore,,benign,pypi_top,
+mpire,,benign,pypi_top,
